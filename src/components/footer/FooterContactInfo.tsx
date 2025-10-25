@@ -7,9 +7,7 @@ const FooterContactInfo = () => {
         <span className="text-2xl font-bold text-exertion-600 dark:text-exertion-400">J3Tech </span>
         <span className="text-xl font-medium text-white">Solutions</span>
       </Link>
-      <p className="text-zinc-400 dark:text-zinc-400 mb-6 max-w-md">
-        Transformamos negocios a través de sistemas y procesos digitales inteligentes. Innovación, eficiencia y excelencia para impulsar su crecimiento empresarial.
-      </p>
+      <p className="text-zinc-400 dark:text-zinc-400 mb-6 max-w-md">Transformamos negócios por meio de sistemas e processos digitais inteligentes. Inovação, eficiência e excelência para impulsionar o crescimento do seu negócio.</p>
       <div className="space-y-4">
         <div className="flex items-start">
           <Mail size={18} className="text-exertion-400 mr-3 mt-0.5" />
