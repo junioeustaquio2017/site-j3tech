@@ -11,22 +11,22 @@ const Footer = () => {
   
   const footerLinks = {
     services: [
-      { name: "Implementación de Sistemas", path: "/servicios/implementacion" },
-      { name: "Automatización de Procesos", path: "/servicios/automatizacion" },
-      { name: "Consultoría Empresarial", path: "/servicios/consultoria" },
-      { name: "Transformación Digital", path: "/servicios/transformacion" }
+      { name: "Implementação de Sistemas", path: "/servicios/implementacion" },
+      { name: "Automação de Processos", path: "/servicios/automatizacion" },
+      { name: "Consultoria Empresarial", path: "/servicios/consultoria" },
+      { name: "Transformação Digital", path: "/servicios/transformacion" }
     ],
     company: [
-      { name: "Sobre Nosotros", path: "/sobre-nosotros" },
-      { name: "Casos de Éxito", path: "/casos-de-exito" },
-      { name: "Testimonios", path: "/testimonios" }
+      { name: "Sobre Nós", path: "/sobre-nosotros" },
+      { name: "Casos de Sucesso", path: "/casos-de-exito" },
+      { name: "Depoimentos", path: "/testimonios" }
     ],
     legal: [
-      { name: "Política de Privacidad", path: "/legal/privacidad" },
-      { name: "Términos de Servicio", path: "/legal/terminos" },
+      { name: "Política de Privacidade", path: "/legal/privacidad" },
+      { name: "Termos de Serviço", path: "/legal/terminos" },
       { name: "Política de Cookies", path: "/legal/cookies" },
-      { name: "Cumplimiento RGPD", path: "/legal/gdpr" },
-      { name: "Accesibilidad", path: "/legal/accesibilidad" }
+      { name: "Conformidade LGPD", path: "/legal/gdpr" },
+      { name: "Acessibilidade", path: "/legal/accesibilidad" }
     ]
   };
   
@@ -42,7 +42,7 @@ const Footer = () => {
           <FooterContactInfo />
           
           {/* Service Links */}
-          <FooterLinks title="Servicios" links={footerLinks.services} />
+          <FooterLinks title="Serviços" links={footerLinks.services} />
           
           {/* Company Links */}
           <FooterLinks title="Empresa" links={footerLinks.company} />
@@ -52,7 +52,7 @@ const Footer = () => {
         <div className="py-6 border-t border-zinc-800 dark:border-zinc-800">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-zinc-500 dark:text-zinc-500 text-sm mb-4 md:mb-0">
-              © {currentYear} Exertion Solutions. Todos los derechos reservados.
+              © {currentYear} Exertion Solutions. Todos os direitos reservados.
             </div>
             
             <FooterSocial />

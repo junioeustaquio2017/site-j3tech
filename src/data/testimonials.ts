@@ -13,7 +13,7 @@ export interface Testimonial {
 export const testimonials: Testimonial[] = [
   {
     id: 1,
-    content: "Exertion Solutions implementó un sistema de gestión integral que transformó completamente nuestros procesos internos. La solución se adaptó perfectamente a nuestras necesidades y hemos logrado una visibilidad total de nuestras operaciones.",
+    content: "A Exertion Solutions implementou um sistema de gestão integral que transformou completamente nossos processos internos. A solução se adaptou perfeitamente às nossas necessidades e conseguimos total visibilidade de nossas operações.",
     author: "Luciana Mendoza",
     title: "CTO, Grupo Industrial Argentino",
     avatar: "https://randomuser.me/api/portraits/women/32.jpg",
@@ -23,27 +23,27 @@ export const testimonials: Testimonial[] = [
   },
   {
     id: 2,
-    content: "La mejora en nuestro sistema de gestión implementada por Exertion ha sido fundamental para nuestro crecimiento. La optimización de procesos y la integración de módulos personalizados nos permitió reducir costos operativos en un 25%.",
+    content: "A melhoria em nosso sistema de gestão implementada pela Exertion foi fundamental para nosso crescimento. A otimização de processos e a integração de módulos personalizados nos permitiu reduzir custos operacionais em 25%.",
     author: "Martín Rodríguez",
-    title: "Director de Operaciones, Finanzas del Sur",
+    title: "Diretor de Operações, Finanças do Sul",
     avatar: "https://randomuser.me/api/portraits/men/41.jpg",
     rating: 5,
-    company: "Finanzas del Sur",
+    company: "Finanças do Sul",
     logo: "https://placehold.co/200x80/e4e4e7/71717a?text=FdS&font=opensans"
   },
   {
     id: 3,
-    content: "Gracias a Exertion logramos obtener la certificación ISO 9001 para nuestro sistema de gestión. Su asesoramiento y las herramientas implementadas fueron claves para cumplir con todos los requisitos normativos en tiempo récord.",
+    content: "Graças à Exertion conseguimos obter a certificação ISO 9001 para nosso sistema de gestão. Sua assessoria e as ferramentas implementadas foram fundamentais para cumprir com todos os requisitos normativos em tempo recorde.",
     author: "Gabriela Fernández",
-    title: "Gerente de TI, Salud Integral",
+    title: "Gerente de TI, Saúde Integral",
     avatar: "https://randomuser.me/api/portraits/women/63.jpg",
     rating: 4,
-    company: "Salud Integral",
-    logo: "https://placehold.co/200x80/e4e4e7/71717a?text=Salud+Integral&font=opensans"
+    company: "Saúde Integral",
+    logo: "https://placehold.co/200x80/e4e4e7/71717a?text=Saude+Integral&font=opensans"
   },
   {
     id: 4,
-    content: "La transformación digital que Exertion Solutions implementó en nuestra empresa revolucionó la forma de trabajar. Pasamos de procesos manuales a un ecosistema totalmente digital, mejorando la eficiencia y la comunicación interna.",
+    content: "A transformação digital que a Exertion Solutions implementou em nossa empresa revolucionou a forma de trabalhar. Passamos de processos manuais para um ecossistema totalmente digital, melhorando a eficiência e a comunicação interna.",
     author: "Diego Bianchi",
     title: "CEO, Logística Pampeana",
     avatar: "https://randomuser.me/api/portraits/men/76.jpg",
@@ -53,9 +53,9 @@ export const testimonials: Testimonial[] = [
   },
   {
     id: 5,
-    content: "La automatización de procesos en nuestro sistema de gestión desarrollada por Exertion nos permitió reducir errores humanos y ahorrar más de 30 horas semanales en tareas administrativas. Una inversión que se pagó sola en menos de 6 meses.",
+    content: "A automação de processos em nosso sistema de gestão desenvolvida pela Exertion nos permitiu reduzir erros humanos e economizar mais de 30 horas semanais em tarefas administrativas. Um investimento que se pagou sozinho em menos de 6 meses.",
     author: "Valentina Gómez",
-    title: "Oficial de Seguridad, SegurData",
+    title: "Oficial de Segurança, SegurData",
     avatar: "https://randomuser.me/api/portraits/women/41.jpg",
     rating: 5,
     company: "SegurData",

@@ -10,32 +10,32 @@ import { Link } from "react-router-dom";
 
 const servicesData = [
   {
-    title: "Implementación Estratégica",
-    description: "Diseñamos e integramos sistemas de gestión adaptados a tu negocio, sin complicaciones.",
+    title: "Implementação Estratégica",
+    description: "Projetamos e integramos sistemas de gestão adaptados ao seu negócio, sem complicações.",
     icon: Settings,
     color: "from-blue-500 to-purple-500",
-    features: ["Análisis de necesidades", "Integración sin interrupciones", "Capacitación completa"]
+    features: ["Análise de necessidades", "Integração sem interrupções", "Capacitação completa"]
   },
   {
-    title: "Mejora Continua",
-    description: "Optimizamos procesos y sistemas existentes para que funcionen mejor, con menos esfuerzo.",
+    title: "Melhoria Contínua",
+    description: "Otimizamos processos e sistemas existentes para que funcionem melhor, com menos esforço.",
     icon: TrendingUp,
     color: "from-green-500 to-teal-500",
-    features: ["Análisis de rendimiento", "Optimización de procesos", "Monitoreo constante"]
+    features: ["Análise de desempenho", "Otimização de processos", "Monitoramento constante"]
   },
   {
-    title: "Digitalización Inteligente",
-    description: "Llevamos tus operaciones al mundo digital, paso a paso y con enfoque práctico.",
+    title: "Digitalização Inteligente",
+    description: "Levamos suas operações ao mundo digital, passo a passo e com foco prático.",
     icon: Smartphone,
     color: "from-orange-500 to-amber-500",
-    features: ["Migración gradual", "Interfaces intuitivas", "Respaldo completo"]
+    features: ["Migração gradual", "Interfaces intuitivas", "Backup completo"]
   },
   {
-    title: "Automatización Eficiente",
-    description: "Transformamos tareas manuales en flujos automáticos que ahorran tiempo y reducen errores.",
+    title: "Automação Eficiente",
+    description: "Transformamos tarefas manuais em fluxos automáticos que economizam tempo e reduzem erros.",
     icon: Zap,
     color: "from-red-500 to-pink-500",
-    features: ["Flujos automatizados", "Reducción de errores", "Ahorro de tiempo"]
+    features: ["Fluxos automatizados", "Redução de erros", "Economia de tempo"]
   }
 ];
 
@@ -51,12 +51,12 @@ const ServicesSection = () => {
       <div className="container mx-auto px-4 relative z-10">
         <div className="text-center mb-16 animate-fade-in">
           <span className="inline-block px-3 py-1 bg-exertion-100 dark:bg-exertion-900/30 text-exertion-600 dark:text-exertion-400 rounded-full text-sm font-medium mb-4">
-            Nuestras Especialidades
+            Nossas Especialidades
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Especialistas en Sistemas de Gestión Empresarial</h2>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Especialistas em Sistemas de Gestão Empresarial</h2>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            Ayudamos a empresas de todos los rubros a implementar, mejorar, digitalizar y automatizar sus sistemas de gestión.
-            Desde la primera etapa hasta la optimización total, diseñamos soluciones a medida para que tu operación sea más eficiente, escalable y competitiva.
+            Ajudamos empresas de todos os setores a implementar, melhorar, digitalizar e automatizar seus sistemas de gestão.
+            Desde a primeira etapa até a otimização total, projetamos soluções sob medida para que sua operação seja mais eficiente, escalável e competitiva.
           </p>
         </div>
 
@@ -90,7 +90,7 @@ const ServicesSection = () => {
                   to="/contacto" 
                   className="text-exertion-600 dark:text-exertion-400 font-medium hover:text-exertion-700 dark:hover:text-exertion-300 transition-colors text-sm"
                 >
-                  Saber Más →
+                  Saiba Mais →
                 </Link>
               </div>
             </div>

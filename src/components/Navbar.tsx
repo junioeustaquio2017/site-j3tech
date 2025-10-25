@@ -41,20 +41,20 @@ const Navbar = () => {
   };
 
   const navItems = [
-    { name: "Inicio", path: "/" },
-    { name: "Nosotros", path: "/sobre-nosotros" },
+    { name: "Início", path: "/" },
+    { name: "Sobre Nós", path: "/sobre-nosotros" },
     {
-      name: "Servicios",
+      name: "Serviços",
       path: "/servicios",
       subItems: [
-        { name: "Implementación de Sistemas", path: "/servicios/implementacion" },
-        { name: "Soluciones de Automatización", path: "/servicios/automatizacion" },
-        { name: "Servicios de Consultoría", path: "/servicios/consultoria" },
-        { name: "Transformación Digital", path: "/servicios/transformacion" },
+        { name: "Implementação de Sistemas", path: "/servicios/implementacion" },
+        { name: "Soluções de Automação", path: "/servicios/automatizacion" },
+        { name: "Serviços de Consultoria", path: "/servicios/consultoria" },
+        { name: "Transformação Digital", path: "/servicios/transformacion" },
       ],
     },
-    { name: "Casos de Éxito", path: "/casos-de-exito" },
-    { name: "Contacto", path: "/contacto" },
+    { name: "Casos de Sucesso", path: "/casos-de-exito" },
+    { name: "Contato", path: "/contacto" },
   ];
 
   return (
@@ -89,7 +89,7 @@ const Navbar = () => {
               <button
                 onClick={() => setIsOpen(!isOpen)}
                 className="text-zinc-200"
-                aria-label="Abrir menú"
+                aria-label="Abrir menu"
               >
                 {isOpen ? <X size={24} /> : <Menu size={24} />}
               </button>

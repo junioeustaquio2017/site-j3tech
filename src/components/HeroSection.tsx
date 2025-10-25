@@ -63,22 +63,22 @@ const HeroSection = () => {
         <div className="lg:w-3/5 text-center lg:text-left mb-8 lg:mb-0 lg:pr-16">
           <div className="inline-flex items-center px-4 py-2 bg-primary/10 border border-primary/20 rounded-full text-primary text-sm font-medium mb-6 animate-fade-in">
             <CheckCircle size={16} className="mr-2" />
-            Especialistas en Sistemas de Gestión Empresarial
+            Especialistas em Sistemas de Gestão Empresarial
           </div>
           
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-5 text-foreground animate-fade-in" style={{ animationDelay: '0.1s' }}>
-            Transformamos tu <span className="text-primary">Gestión Empresarial</span> en tu Ventaja Competitiva
+            Transformamos sua <span className="text-primary">Gestão Empresarial</span> em sua Vantagem Competitiva
           </h1>
           
           <p className="text-lg md:text-xl text-muted-foreground mb-6 leading-relaxed animate-fade-in" style={{ animationDelay: '0.2s' }}>
-            Ayudamos a empresas de todos los rubros a <span className="text-foreground font-semibold">implementar, mejorar, digitalizar y automatizar</span> sus sistemas de gestión. Desde la primera etapa hasta la optimización total.
+            Ajudamos empresas de todos os setores a <span className="text-foreground font-semibold">implementar, melhorar, digitalizar e automatizar</span> seus sistemas de gestão. Desde a primeira etapa até a otimização total.
           </p>
 
           {/* Trust indicators */}
           <div className="flex flex-wrap items-center justify-center lg:justify-start gap-6 mb-6 text-sm text-muted-foreground animate-fade-in" style={{ animationDelay: '0.3s' }}>
             <div className="flex items-center">
               <TrendingUp size={16} className="mr-2 text-primary" />
-              +200% Eficiencia Promedio
+              +200% Eficiência Média
             </div>
             <div className="flex items-center">
               <Users size={16} className="mr-2 text-primary" />
@@ -86,7 +86,7 @@ const HeroSection = () => {
             </div>
             <div className="flex items-center">
               <Zap size={16} className="mr-2 text-primary" />
-              Soporte Humano 24/7
+              Suporte Humano 24/7
             </div>
           </div>
           
@@ -95,7 +95,7 @@ const HeroSection = () => {
               to="/contacto" 
               className="group px-6 py-3 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-all duration-300 flex items-center space-x-2 shadow-lg hover:shadow-xl hover:-translate-y-1 font-semibold"
             >
-              <span>Optimizar mi Gestión</span>
+              <span>Otimizar minha Gestão</span>
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
             </Link>
             <Link 
@@ -103,18 +103,18 @@ const HeroSection = () => {
               className="group px-6 py-3 bg-transparent border border-border text-foreground rounded-lg hover:bg-muted transition-all duration-300 flex items-center space-x-2 font-medium"
             >
               <Phone size={18} />
-              <span>Hablar con un Especialista</span>
+              <span>Falar com um Especialista</span>
             </Link>
           </div>
 
           {/* Bottom guarantee */}
           <p className="text-sm text-muted-foreground mt-4 animate-fade-in" style={{ animationDelay: '0.5s' }}>
-            ✓ Consulta gratuita de 30 minutos • ✓ Análisis personalizado • ✓ Sin compromisos
+            ✓ Consulta gratuita de 30 minutos • ✓ Análise personalizada • ✓ Sem compromissos
           </p>
 
           {/* Client logos */}
           <div className="mt-8 animate-fade-in" style={{ animationDelay: '0.6s' }}>
-            <p className="text-xs text-muted-foreground mb-4 text-center lg:text-left">Confían en nosotros:</p>
+            <p className="text-xs text-muted-foreground mb-4 text-center lg:text-left">Confiam em nós:</p>
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-md lg:max-w-none mx-auto lg:mx-0">
               <div className="group relative bg-white/95 backdrop-blur-sm border border-white/20 rounded-xl p-6 hover:bg-white transition-all duration-500 hover:shadow-xl hover:-translate-y-2 hover:scale-105 shadow-lg">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -191,7 +191,7 @@ const HeroSection = () => {
       {/* Scroll indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
         <button onClick={scrollToNextSection} className="flex flex-col items-center text-muted-foreground hover:text-foreground transition-colors group">
-          <span className="text-sm mb-1 group-hover:text-primary transition-colors">Descubre más</span>
+          <span className="text-sm mb-1 group-hover:text-primary transition-colors">Descubra mais</span>
           <ChevronDown size={20} className="group-hover:text-primary transition-colors" />
         </button>
       </div>
