@@ -3,7 +3,10 @@ import React, { useEffect } from "react";
 import PageLayout from "@/components/layout/PageLayout";
 import HeroSection from "@/components/HeroSection";
 import ServicesSection from "@/components/ServicesSection";
-import TestimonialsSection from "@/components/TestimonialsSection";
+import TechStackSection from "@/components/TechStackSection";
+import UseCasesSection from "@/components/UseCasesSection";
+import ProcessSection from "@/components/ProcessSection";
+import InteractiveDemoSection from "@/components/InteractiveDemoSection";
 import ContactSection from "@/components/ContactSection";
 import TeamSection from "@/components/TeamSection";
 import StatsSection from "@/components/StatsSection";
@@ -43,8 +46,17 @@ const Index = () => {
       {/* Stats Section */}
       <StatsSection />
       
-      {/* Testimonials Section */}
-      <TestimonialsSection />
+      {/* Tech Stack Section */}
+      <TechStackSection />
+      
+      {/* Use Cases Section */}
+      <UseCasesSection />
+      
+      {/* Process Section */}
+      <ProcessSection />
+      
+      {/* Interactive Demo Section */}
+      <InteractiveDemoSection />
       
       {/* Latest Clients Section */}
       <LatestClientsSection />
