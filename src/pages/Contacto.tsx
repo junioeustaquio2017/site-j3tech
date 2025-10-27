@@ -1,40 +1,36 @@
-
 import React from "react";
 import PageLayout from "@/components/layout/PageLayout";
 import PageHeader from "@/components/layout/PageHeader";
 import ContactInfo from "@/components/contacto/ContactInfo";
-import ContactFAQ from "@/components/contacto/ContactFAQ";
+import AnalysisForm from "@/components/contacto/AnalysisForm";
+import ContactBenefits from "@/components/contacto/ContactBenefits";
 
 const Contacto = () => {
   return (
     <PageLayout>
       <PageHeader 
-        title="Contato"
-        description="Estamos aqui para ajudá-lo. Entre em contato conosco para qualquer consulta ou para agendar uma demonstração."
+        title="Análise Gratuita"
+        description="Descubra como podemos otimizar seus processos e acelerar o crescimento da sua empresa"
         breadcrumbs={[
           { label: "Início", path: "/" },
-          { label: "Contato" }
+          { label: "Análise Gratuita" }
         ]}
       />
       
-      {/* Contact Information */}
-      <section className="section-main py-10">
+      {/* Two Column Layout - Form and Contact Info */}
+      <section className="section-main py-16">
         <div className="container mx-auto px-4">
-          <div className="max-w-5xl mx-auto">
-            <div className="grid grid-cols-1">
-              {/* Contact Information */}
+          <div className="max-w-6xl mx-auto">
+            <div className="grid md:grid-cols-2 gap-8">
+              <AnalysisForm />
               <ContactInfo />
             </div>
           </div>
         </div>
       </section>
       
-      {/* FAQ Section */}
-      <section className="section-data py-10">
-        <div className="container mx-auto px-4">
-          <ContactFAQ />
-        </div>
-      </section>
+      {/* Benefits Section */}
+      <ContactBenefits />
     </PageLayout>
   );
 };

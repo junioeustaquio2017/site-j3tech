@@ -1,74 +1,69 @@
-
 import React from "react";
-import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 
 const ContactInfo = () => {
+  const contactItems = [
+    {
+      icon: Mail,
+      title: "E-mail",
+      content: "jcastro@exertionai.com",
+      href: "mailto:jcastro@exertionai.com",
+    },
+    {
+      icon: Phone,
+      title: "Telefone",
+      content: "+54 299 527 1420",
+      href: "tel:+542995271420",
+    },
+    {
+      icon: MessageCircle,
+      title: "WhatsApp",
+      content: "+55 (31) 98827-2864",
+      href: "https://wa.me/5531988272864",
+    },
+    {
+      icon: MapPin,
+      title: "Localização",
+      content: "Neuquén Capital, Província de Neuquén, Argentina",
+      href: null,
+    },
+  ];
+
   return (
     <div>
       <h2 className="text-2xl font-bold mb-6">Informações de Contato</h2>
+      <p className="text-muted-foreground mb-8">
+        Entre em contato conosco através de qualquer um dos canais abaixo. Estamos prontos para ajudar!
+      </p>
       
       <div className="space-y-6">
-        <div className="flex items-start">
-          <div className="w-12 h-12 bg-zinc-800 text-exertion-400 rounded-lg flex items-center justify-center mr-4">
-            <Phone size={24} />
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-1">Telefone</h3>
-            <p className="text-zinc-300">+54 299 527 1420</p>
-          </div>
-        </div>
-        
-        <div className="flex items-start">
-          <div className="w-12 h-12 bg-zinc-800 text-exertion-400 rounded-lg flex items-center justify-center mr-4">
-            <Mail size={24} />
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-1">E-mail</h3>
-            <p className="text-zinc-300">jcastro@exertionai.com</p>
-          </div>
-        </div>
-        
-        <div className="flex items-start">
-          <div className="w-12 h-12 bg-zinc-800 text-exertion-400 rounded-lg flex items-center justify-center mr-4">
-            <MapPin size={24} />
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-1">Endereço</h3>
-            <p className="text-zinc-300">
-              Neuquén Capital<br />
-              Província de Neuquén, Argentina
-            </p>
-          </div>
-        </div>
-        
-        <div className="flex items-start">
-          <div className="w-12 h-12 bg-zinc-800 text-exertion-400 rounded-lg flex items-center justify-center mr-4">
-            <Clock size={24} />
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-1">Horário de Atendimento</h3>
-            <p className="text-zinc-300">
-              Segunda a Sexta: 9h - 18h<br />
-              Sábados e Domingos: Fechado
-            </p>
-          </div>
-        </div>
-      </div>
-      
-      {/* Map */}
-      <div className="mt-8">
-        <div className="bg-zinc-800 h-64 rounded-xl overflow-hidden">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d197075.19260599426!2d-68.26339215!3d-38.95212445!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x960a33ba35eb8e35%3A0x6220acb810e3e2f5!2sNeuqu%C3%A9n%2C%20Argentina!5e0!3m2!1sen!2sus!4v1711463660353!5m2!1sen!2sus" 
-            width="100%" 
-            height="100%" 
-            style={{ border: 0 }} 
-            allowFullScreen={true} 
-            loading="lazy" 
-            referrerPolicy="no-referrer-when-downgrade"
-            title="Localização da Exertion Solutions"
-          ></iframe>
-        </div>
+        {contactItems.map((item, index) => {
+          const Icon = item.icon;
+          const content = item.href ? (
+            <a
+              href={item.href}
+              target={item.href.startsWith("http") ? "_blank" : undefined}
+              rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+              className="text-foreground hover:text-green-500 transition-colors"
+            >
+              {item.content}
+            </a>
+          ) : (
+            <p className="text-foreground">{item.content}</p>
+          );
+
+          return (
+            <div key={index} className="flex items-start gap-4">
+              <div className="flex-shrink-0 w-14 h-14 bg-green-500 text-white rounded-full flex items-center justify-center">
+                <Icon size={24} />
+              </div>
+              <div className="pt-2">
+                <h3 className="text-lg font-semibold mb-1">{item.title}</h3>
+                {content}
+              </div>
+            </div>
+          );
+        })}
       </div>
     </div>
   );
