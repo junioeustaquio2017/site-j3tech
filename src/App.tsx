@@ -13,7 +13,7 @@ import Consultoria from "./pages/servicios/Consultoria";
 import Transformacion from "./pages/servicios/Transformacion";
 import Testimonios from "./pages/Testimonios";
 import Contacto from "./pages/Contacto";
-import SobreNosotros from "./pages/SobreNosotros";
+import SobreNos from "./pages/SobreNos";
 import CasosDeExito from "./pages/CasosDeExito";
 import CasoDeExitoDetalle from "./pages/CasoDeExitoDetalle";
 import NotFound from "./pages/NotFound";
@@ -54,7 +54,7 @@ const App = () => (
           <Route path="/servicios/consultoria" element={<Consultoria />} />
           <Route path="/servicios/transformacion" element={<Transformacion />} />
           <Route path="/testimonios" element={<Testimonios />} />
-          <Route path="/sobre-nosotros" element={<SobreNosotros />} />
+          <Route path="/sobre-nos" element={<SobreNos />} />
           <Route path="/casos-de-exito" element={<CasosDeExito />} />
           <Route path="/casos-de-exito/:id" element={<CasoDeExitoDetalle />} />
           <Route path="/contacto" element={<Contacto />} />

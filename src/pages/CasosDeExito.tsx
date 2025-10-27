@@ -16,11 +16,11 @@ const CasosDeExito = () => {
   return (
     <PageLayout>
       <PageHeader 
-        title="Casos de Éxito"
-        description="Descubra cómo nuestras soluciones han transformado empresas en diferentes industrias"
+        title="Casos de Sucesso"
+        description="Descubra como nossas soluções transformaram empresas em diferentes indústrias"
         breadcrumbs={[
-          { label: "Inicio", path: "/" },
-          { label: "Casos de Éxito" }
+          { label: "Início", path: "/" },
+          { label: "Casos de Sucesso" }
         ]}
       />
       
@@ -30,7 +30,7 @@ const CasosDeExito = () => {
           <div className="max-w-7xl mx-auto">
             <PageTitle 
               title="Casos Destacados" 
-              subtitle="Conoce nuestros proyectos más exitosos" 
+              subtitle="Conheça nossos projetos mais bem-sucedidos" 
             />
             
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -73,20 +73,20 @@ const CasosDeExito = () => {
           <div className="max-w-7xl mx-auto">              
             {/* CTA Block */}
             <div className="bg-zinc-800/50 rounded-xl p-8 border border-zinc-700 text-center">
-              <h3 className="text-2xl font-bold mb-4">¿Listo para Ser Nuestro Próximo Caso de Éxito?</h3>
+              <h3 className="text-2xl font-bold mb-4">Pronto para Ser Nosso Próximo Caso de Sucesso?</h3>
               <p className="text-zinc-300 mb-6 max-w-3xl mx-auto">
-                Permítanos ayudarle a transformar sus operaciones empresariales con nuestras soluciones personalizadas de gestión y automatización.
+                Permita-nos ajudá-lo a transformar suas operações empresariais com nossas soluções personalizadas de gestão e automação.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-4">
                 <Link to="/contacto">
                   <Button size="lg" className="w-full sm:w-auto bg-exertion-600 hover:bg-exertion-700 text-white">
-                    Quiero más info
+                    Quero mais informações
                     <ExternalLink size={16} />
                   </Button>
                 </Link>
                 <Link to="/servicios">
                   <Button size="lg" variant="outline" className="w-full sm:w-auto border-zinc-600 hover:bg-zinc-700">
-                    Explorar Nuestros Servicios
+                    Explorar Nossos Serviços
                   </Button>
                 </Link>
               </div>

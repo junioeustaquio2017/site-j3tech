@@ -11,26 +11,26 @@ interface FAQItem {
 const ContactFAQ = () => {
   const faqItems: FAQItem[] = [
     {
-      question: "¿Cuánto tiempo lleva implementar una solución completa?",
-      answer: "El tiempo de implementación varía según la complejidad del proyecto, pero generalmente oscila entre 4-12 semanas. Realizamos una evaluación detallada al inicio para proporcionar un cronograma preciso."
+      question: "Quanto tempo leva para implementar uma solução completa?",
+      answer: "O tempo de implementação varia de acordo com a complexidade do projeto, mas geralmente oscila entre 4-12 semanas. Realizamos uma avaliação detalhada no início para fornecer um cronograma preciso."
     },
     {
-      question: "¿Ofrecen servicios de capacitación para nuestro personal?",
-      answer: "Sí, proporcionamos capacitación completa para asegurar que su equipo pueda utilizar eficazmente los sistemas implementados. Esto incluye sesiones presenciales y recursos online."
+      question: "Vocês oferecem serviços de capacitação para nossa equipe?",
+      answer: "Sim, fornecemos capacitação completa para garantir que sua equipe possa utilizar efetivamente os sistemas implementados. Isso inclui sessões presenciais e recursos online."
     },
     {
-      question: "¿Sus soluciones se integran con los sistemas existentes?",
-      answer: "Absolutamente. Diseñamos nuestras soluciones para integrarse perfectamente con sus sistemas existentes, minimizando interrupciones y maximizando el retorno de su inversión tecnológica actual."
+      question: "Suas soluções se integram com os sistemas existentes?",
+      answer: "Absolutamente. Projetamos nossas soluções para se integrar perfeitamente com seus sistemas existentes, minimizando interrupções e maximizando o retorno de seu investimento tecnológico atual."
     },
     {
-      question: "¿Qué tipo de soporte ofrecen después de la implementación?",
-      answer: "Ofrecemos varios niveles de soporte post-implementación, desde soporte técnico básico hasta mantenimiento y optimización continuos. Podemos personalizar un plan de soporte que se adapte a sus necesidades específicas."
+      question: "Que tipo de suporte vocês oferecem após a implementação?",
+      answer: "Oferecemos vários níveis de suporte pós-implementação, desde suporte técnico básico até manutenção e otimização contínuas. Podemos personalizar um plano de suporte que se adapte às suas necessidades específicas."
     }
   ];
   
   return (
     <div className="max-w-4xl mx-auto">
-      <h2 className="text-3xl font-bold mb-8 text-center">Preguntas Frecuentes</h2>
+      <h2 className="text-3xl font-bold mb-8 text-center">Perguntas Frequentes</h2>
       
       <div className="space-y-4">
         {faqItems.map((item, index) => (
@@ -46,7 +46,7 @@ const ContactFAQ = () => {
           to="/servicios" 
           className="text-exertion-400 font-medium hover:text-exertion-300 flex items-center justify-center"
         >
-          <span>Ver más preguntas frecuentes</span>
+          <span>Ver mais perguntas frequentes</span>
           <ChevronRight size={16} className="ml-1" />
         </Link>
       </div>

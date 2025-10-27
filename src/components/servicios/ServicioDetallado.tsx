@@ -35,7 +35,7 @@ const ServicioDetallado = ({ title, description, icon: Icon, path, features, rev
           to={path}
           className="inline-flex items-center text-exertion-400 font-medium hover:text-exertion-300"
         >
-          Conocer más
+          Saiba mais
           <ChevronRight size={16} className="ml-1" />
         </Link>
       </div>

@@ -21,15 +21,15 @@ const CasoDeExitoDetalle = () => {
         <main className="flex-grow bg-zinc-900 dark:bg-zinc-950 py-16">
           <div className="container mx-auto px-4">
             <div className="text-center">
-              <h1 className="text-3xl font-bold text-zinc-100 dark:text-zinc-50">Caso no encontrado</h1>
-              <p className="mt-4 text-zinc-300 dark:text-zinc-400">Lo sentimos, el caso que buscas no existe.</p>
+              <h1 className="text-3xl font-bold text-zinc-100 dark:text-zinc-50">Caso não encontrado</h1>
+              <p className="mt-4 text-zinc-300 dark:text-zinc-400">Desculpe, o caso que você procura não existe.</p>
               <div className="mt-8">
                 <Link 
                   to="/casos-de-exito" 
                   className="inline-flex items-center px-4 py-2 bg-zinc-700 hover:bg-zinc-600 text-white font-medium rounded-lg"
                 >
                   <ChevronLeft size={16} className="mr-2" />
-                  Volver a Casos de Éxito
+                  Voltar para Casos de Sucesso
                 </Link>
               </div>
             </div>

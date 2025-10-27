@@ -5,7 +5,7 @@ import { Phone, Mail, MapPin, Clock } from "lucide-react";
 const ContactInfo = () => {
   return (
     <div>
-      <h2 className="text-2xl font-bold mb-6">Información de Contacto</h2>
+      <h2 className="text-2xl font-bold mb-6">Informações de Contato</h2>
       
       <div className="space-y-6">
         <div className="flex items-start">
@@ -13,7 +13,7 @@ const ContactInfo = () => {
             <Phone size={24} />
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-1">Teléfono</h3>
+            <h3 className="text-lg font-semibold mb-1">Telefone</h3>
             <p className="text-zinc-300">+54 299 527 1420</p>
           </div>
         </div>
@@ -23,7 +23,7 @@ const ContactInfo = () => {
             <Mail size={24} />
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-1">Correo Electrónico</h3>
+            <h3 className="text-lg font-semibold mb-1">E-mail</h3>
             <p className="text-zinc-300">jcastro@exertionai.com</p>
           </div>
         </div>
@@ -33,10 +33,10 @@ const ContactInfo = () => {
             <MapPin size={24} />
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-1">Dirección</h3>
+            <h3 className="text-lg font-semibold mb-1">Endereço</h3>
             <p className="text-zinc-300">
               Neuquén Capital<br />
-              Provincia de Neuquén, Argentina
+              Província de Neuquén, Argentina
             </p>
           </div>
         </div>
@@ -46,10 +46,10 @@ const ContactInfo = () => {
             <Clock size={24} />
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-1">Horario de Atención</h3>
+            <h3 className="text-lg font-semibold mb-1">Horário de Atendimento</h3>
             <p className="text-zinc-300">
-              Lunes a Viernes: 9:00 - 18:00<br />
-              Sábados y Domingos: Cerrado
+              Segunda a Sexta: 9h - 18h<br />
+              Sábados e Domingos: Fechado
             </p>
           </div>
         </div>
@@ -66,7 +66,7 @@ const ContactInfo = () => {
             allowFullScreen={true} 
             loading="lazy" 
             referrerPolicy="no-referrer-when-downgrade"
-            title="Ubicación de Exertion Solutions"
+            title="Localização da Exertion Solutions"
           ></iframe>
         </div>
       </div>

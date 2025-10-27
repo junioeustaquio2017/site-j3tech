@@ -6,10 +6,10 @@ import { Clock, Users, Target, MapPin, Trophy, Building } from "lucide-react";
 
 const CompanyStats = () => {
   const stats = [
-    { value: "15+", label: "Años de Experiencia", icon: Clock },
-    { value: "500+", label: "Empleados de Clientes Satisfechos", icon: Users },
-    { value: "4+", label: "Provincias", icon: MapPin },
-    { value: "98%", label: "Tasa de Retención", icon: Target }
+    { value: "15+", label: "Anos de Experiência", icon: Clock },
+    { value: "500+", label: "Funcionários de Clientes Satisfeitos", icon: Users },
+    { value: "4+", label: "Províncias", icon: MapPin },
+    { value: "98%", label: "Taxa de Retenção", icon: Target }
   ];
 
   return (
@@ -34,9 +34,9 @@ const CompanyValues = () => {
         <div className="w-16 h-16 bg-zinc-700 text-exertion-400 rounded-full flex items-center justify-center mx-auto mb-4">
           <Trophy size={32} />
         </div>
-        <h3 className="text-xl font-semibold mb-3">Excelencia</h3>
+        <h3 className="text-xl font-semibold mb-3">Excelência</h3>
         <p className="text-zinc-300">
-          Nos esforzamos por alcanzar los más altos estándares en cada proyecto y solución que desarrollamos.
+          Nos esforçamos para alcançar os mais altos padrões em cada projeto e solução que desenvolvemos.
         </p>
       </div>
       
@@ -44,9 +44,9 @@ const CompanyValues = () => {
         <div className="w-16 h-16 bg-zinc-700 text-exertion-400 rounded-full flex items-center justify-center mx-auto mb-4">
           <Building size={32} />
         </div>
-        <h3 className="text-xl font-semibold mb-3">Integridad</h3>
+        <h3 className="text-xl font-semibold mb-3">Integridade</h3>
         <p className="text-zinc-300">
-          Actuamos con honestidad, transparencia y responsabilidad en todas nuestras relaciones comerciales.
+          Agimos com honestidade, transparência e responsabilidade em todas as nossas relações comerciais.
         </p>
       </div>
       
@@ -54,24 +54,24 @@ const CompanyValues = () => {
         <div className="w-16 h-16 bg-zinc-700 text-exertion-400 rounded-full flex items-center justify-center mx-auto mb-4">
           <Users size={32} />
         </div>
-        <h3 className="text-xl font-semibold mb-3">Colaboración</h3>
+        <h3 className="text-xl font-semibold mb-3">Colaboração</h3>
         <p className="text-zinc-300">
-          Trabajamos estrechamente con nuestros clientes para entender sus necesidades y crear soluciones que superen sus expectativas.
+          Trabalhamos estreitamente com nossos clientes para entender suas necessidades e criar soluções que superem suas expectativas.
         </p>
       </div>
     </div>
   );
 };
 
-const SobreNosotros = () => {
+const SobreNos = () => {
   return (
     <PageLayout>
       <PageHeader 
-        title="Sobre Nosotros"
-        description="Conozca nuestra historia, visión y el equipo detrás de Exertion Solutions"
+        title="Sobre Nós"
+        description="Conheça nossa história, visão e a equipe por trás da Exertion Solutions"
         breadcrumbs={[
-          { label: "Inicio", path: "/" },
-          { label: "Sobre Nosotros" }
+          { label: "Início", path: "/" },
+          { label: "Sobre Nós" }
         ]}
       />
       
@@ -85,7 +85,7 @@ const SobreNosotros = () => {
                 <div className="relative overflow-hidden rounded-xl shadow-lg group">
                   <img 
                     src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" 
-                    alt="Oficina de Exertion Solutions"
+                    alt="Oficina da Exertion Solutions"
                     className="w-full h-80 object-cover transition-transform duration-700 group-hover:scale-110"
                   />
                   <div className="absolute inset-0 bg-gradient-to-r from-exertion-900/10 to-exertion-500/30 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -94,12 +94,12 @@ const SobreNosotros = () => {
               </div>
               
               <div className="md:w-1/2">
-                <h2 className="text-3xl font-bold mb-6">Nuestra Misión</h2>
+                <h2 className="text-3xl font-bold mb-6">Nossa Missão</h2>
                 <p className="text-zinc-300 mb-6 leading-relaxed">
-                  En Exertion Solutions, nos dedicamos a transformar la forma en que las empresas operan mediante la implementación de sistemas de gestión empresarial y soluciones de automatización personalizadas que optimizan procesos, reducen costos y aumentan la eficiencia.
+                  Na Exertion Solutions, nos dedicamos a transformar a forma como as empresas operam mediante a implementação de sistemas de gestão empresarial e soluções de automação personalizadas que otimizam processos, reduzem custos e aumentam a eficiência.
                 </p>
                 <p className="text-zinc-300 leading-relaxed">
-                  Nuestro compromiso es ofrecer soluciones tecnológicas innovadoras y accesibles que permitan a las organizaciones de todos los tamaños aprovechar al máximo sus recursos y alcanzar sus objetivos de negocio.
+                  Nosso compromisso é oferecer soluções tecnológicas inovadoras e acessíveis que permitam às organizações de todos os tamanhos aproveitar ao máximo seus recursos e alcançar seus objetivos de negócio.
                 </p>
               </div>
             </div>
@@ -110,7 +110,7 @@ const SobreNosotros = () => {
                 <div className="relative overflow-hidden rounded-xl shadow-lg perspective-1000">
                   <img 
                     src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=1469&q=80" 
-                    alt="Visión de Exertion Solutions"
+                    alt="Visão da Exertion Solutions"
                     className="w-full h-80 object-cover animate-pulse-slow"
                   />
                   <div className="absolute inset-0 bg-gradient-to-tr from-blue-600/20 via-transparent to-purple-600/40 mix-blend-overlay"></div>
@@ -119,12 +119,12 @@ const SobreNosotros = () => {
               </div>
               
               <div className="md:w-1/2 md:order-1">
-                <h2 className="text-3xl font-bold mb-6">Nuestra Visión</h2>
+                <h2 className="text-3xl font-bold mb-6">Nossa Visão</h2>
                 <p className="text-zinc-300 mb-6 leading-relaxed">
-                  Aspiramos a ser líderes globales en la transformación digital de empresas, reconocidos por nuestra excelencia técnica, innovación constante y el impacto positivo que generamos en el éxito de nuestros clientes.
+                  Aspiramos a ser líderes globais na transformação digital de empresas, reconhecidos por nossa excelência técnica, inovação constante e o impacto positivo que geramos no sucesso de nossos clientes.
                 </p>
                 <p className="text-zinc-300 leading-relaxed">
-                  Buscamos crear un futuro donde la tecnología empresarial sea accesible, eficiente y un verdadero impulsor de valor para organizaciones de todos los sectores y tamaños.
+                  Buscamos criar um futuro onde a tecnologia empresarial seja acessível, eficiente e um verdadeiro impulsionador de valor para organizações de todos os setores e tamanhos.
                 </p>
               </div>
             </div>
@@ -139,7 +139,7 @@ const SobreNosotros = () => {
       <section className="section-main py-10">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-8 text-center">Nuestros Valores</h2>
+            <h2 className="text-3xl font-bold mb-8 text-center">Nossos Valores</h2>
             <CompanyValues />
           </div>
         </div>
@@ -148,4 +148,4 @@ const SobreNosotros = () => {
   );
 };
 
-export default SobreNosotros;
+export default SobreNos;

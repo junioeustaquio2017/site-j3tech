@@ -9,11 +9,11 @@ const Contacto = () => {
   return (
     <PageLayout>
       <PageHeader 
-        title="Contacto"
-        description="Estamos aquí para ayudarle. Contáctenos para cualquier consulta o para programar una demostración."
+        title="Contato"
+        description="Estamos aqui para ajudá-lo. Entre em contato conosco para qualquer consulta ou para agendar uma demonstração."
         breadcrumbs={[
-          { label: "Inicio", path: "/" },
-          { label: "Contacto" }
+          { label: "Início", path: "/" },
+          { label: "Contato" }
         ]}
       />
       

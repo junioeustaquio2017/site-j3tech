@@ -11,51 +11,51 @@ import ProcesoEtapa from "@/components/servicios/ProcesoEtapa";
 const Servicios = () => {
   const serviciosDetallados = [
     {
-      title: "Implementación Estratégica",
-      description: "Diseñamos e integramos sistemas de gestión adaptados a tu negocio, sin complicaciones.",
+      title: "Implementação Estratégica",
+      description: "Projetamos e integramos sistemas de gestão adaptados ao seu negócio, sem complicações.",
       icon: Server,
       path: "/servicios/implementacion",
       features: [
-        "Análisis de necesidades específicas",
-        "Diseño de arquitectura personalizada",
-        "Integración sin interrupciones",
-        "Capacitación completa del equipo"
+        "Análise de necessidades específicas",
+        "Design de arquitetura personalizada",
+        "Integração sem interrupções",
+        "Capacitação completa da equipe"
       ]
     },
     {
-      title: "Mejora Continua",
-      description: "Optimizamos procesos y sistemas existentes para que funcionen mejor, con menos esfuerzo.",
+      title: "Melhoria Contínua",
+      description: "Otimizamos processos e sistemas existentes para que funcionem melhor, com menos esforço.",
       icon: Bot,
       path: "/servicios/mejora-continua",
       features: [
-        "Análisis de rendimiento actual",
-        "Identificación de oportunidades",
-        "Optimización de procesos",
-        "Monitoreo y ajustes constantes"
+        "Análise de desempenho atual",
+        "Identificação de oportunidades",
+        "Otimização de processos",
+        "Monitoramento e ajustes constantes"
       ]
     },
     {
-      title: "Digitalización Inteligente",
-      description: "Llevamos tus operaciones al mundo digital, paso a paso y con enfoque práctico.",
+      title: "Digitalização Inteligente",
+      description: "Levamos suas operações ao mundo digital, passo a passo e com abordagem prática.",
       icon: Compass,
       path: "/servicios/digitalizacion",
       features: [
-        "Migración gradual y segura",
+        "Migração gradual e segura",
         "Interfaces intuitivas",
-        "Respaldo y recuperación",
-        "Capacitación personalizada"
+        "Backup e recuperação",
+        "Capacitação personalizada"
       ]
     },
     {
-      title: "Automatización Eficiente",
-      description: "Transformamos tareas manuales en flujos automáticos que ahorran tiempo y reducen errores.",
+      title: "Automação Eficiente",
+      description: "Transformamos tarefas manuais em fluxos automáticos que economizam tempo e reduzem erros.",
       icon: Lightbulb,
       path: "/servicios/automatizacion",
       features: [
-        "Flujos de trabajo automatizados",
-        "Reducción significativa de errores",
-        "Ahorro sustancial de tiempo",
-        "Escalabilidad garantizada"
+        "Fluxos de trabalho automatizados",
+        "Redução significativa de erros",
+        "Economia substancial de tempo",
+        "Escalabilidade garantida"
       ]
     }
   ];
@@ -63,11 +63,11 @@ const Servicios = () => {
   return (
     <PageLayout>
       <PageHeader 
-        title="Especialistas en Sistemas de Gestión"
-        description="Implementamos, mejoramos, digitalizamos y automatizamos sistemas de gestión empresarial para todos los rubros"
+        title="Especialistas em Sistemas de Gestão"
+        description="Implementamos, melhoramos, digitalizamos e automatizamos sistemas de gestão empresarial para todos os segmentos"
         breadcrumbs={[
-          { label: "Inicio", path: "/" },
-          { label: "Servicios" }
+          { label: "Início", path: "/" },
+          { label: "Serviços" }
         ]}
       />
       
@@ -80,7 +80,7 @@ const Servicios = () => {
       <section className="section-data py-10">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-8 text-center">Nuestras Especialidades</h2>
+            <h2 className="text-3xl font-bold mb-8 text-center">Nossas Especialidades</h2>
             
             <div className="space-y-10">
               {serviciosDetallados.map((servicio, index) => (
@@ -103,31 +103,31 @@ const Servicios = () => {
       <section className="section-main py-10">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold mb-6 text-center">¿Cómo Funciona Nuestro Proceso?</h2>
+            <h2 className="text-3xl font-bold mb-6 text-center">Como Funciona Nosso Processo?</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
               <ProcesoEtapa 
                 number={1}
                 title="Consulta Inicial"
-                description="Evaluamos sus necesidades actuales y objetivos para desarrollar una estrategia personalizada."
+                description="Avaliamos suas necessidades atuais e objetivos para desenvolver uma estratégia personalizada."
               />
               
               <ProcesoEtapa 
                 number={2}
-                title="Implementación"
-                description="Nuestro equipo de expertos implementa las soluciones diseñadas con mínima interrupción de sus operaciones."
+                title="Implementação"
+                description="Nossa equipe de especialistas implementa as soluções projetadas com mínima interrupção de suas operações."
               />
               
               <ProcesoEtapa 
                 number={3}
-                title="Soporte Continuo"
-                description="Proporcionamos capacitación y soporte continuo para garantizar el éxito a largo plazo de su implementación."
+                title="Suporte Contínuo"
+                description="Fornecemos capacitação e suporte contínuo para garantir o sucesso a longo prazo de sua implementação."
               />
             </div>
             
             <div className="bg-zinc-800/50 rounded-xl p-8 border border-zinc-700">
-              <h3 className="text-2xl font-bold mb-4 text-center">¿Necesita una solución personalizada?</h3>
-              <p className="text-center mb-6">Contáctenos hoy para discutir cómo podemos adaptar nuestros servicios a sus necesidades específicas.</p>
+              <h3 className="text-2xl font-bold mb-4 text-center">Precisa de uma solução personalizada?</h3>
+              <p className="text-center mb-6">Entre em contato conosco hoje para discutir como podemos adaptar nossos serviços às suas necessidades específicas.</p>
               <div className="flex justify-center">
                 <Link 
                   to="/contacto" 
