@@ -40,29 +40,30 @@ const Index = () => {
       {/* Hero Section */}
       <HeroSection />
       
+      {/* TEMPORARIAMENTE OCULTO - Descomentar para reativar */}
       {/* Services Section */}
-      <ServicesSection />
+      {/* <ServicesSection /> */}
       
       {/* Stats Section */}
-      <StatsSection />
+      {/* <StatsSection /> */}
       
       {/* Tech Stack Section */}
-      <TechStackSection />
+      {/* <TechStackSection /> */}
       
       {/* Use Cases Section */}
-      <UseCasesSection />
+      {/* <UseCasesSection /> */}
       
       {/* Process Section */}
-      <ProcessSection />
+      {/* <ProcessSection /> */}
       
       {/* Interactive Demo Section */}
-      <InteractiveDemoSection />
+      {/* <InteractiveDemoSection /> */}
       
       {/* Latest Clients Section */}
-      <LatestClientsSection />
+      {/* <LatestClientsSection /> */}
       
       {/* Team Section */}
-      <TeamSection />
+      {/* <TeamSection /> */}
       
       {/* Contact Section */}
       <ContactSection />

@@ -48,15 +48,18 @@ const App = () => (
         <ScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/servicios" element={<Servicios />} />
-          <Route path="/servicios/implementacion" element={<Implementacion />} />
-          <Route path="/servicios/automatizacion" element={<Automatizacion />} />
-          <Route path="/servicios/consultoria" element={<Consultoria />} />
-          <Route path="/servicios/transformacion" element={<Transformacion />} />
-          <Route path="/testimonios" element={<Testimonios />} />
-          <Route path="/sobre-nos" element={<SobreNos />} />
-          <Route path="/casos-de-exito" element={<CasosDeExito />} />
-          <Route path="/casos-de-exito/:id" element={<CasoDeExitoDetalle />} />
+          
+          {/* TEMPORARIAMENTE OCULTO - Descomentar para reativar */}
+          {/* <Route path="/servicios" element={<Servicios />} /> */}
+          {/* <Route path="/servicios/implementacion" element={<Implementacion />} /> */}
+          {/* <Route path="/servicios/automatizacion" element={<Automatizacion />} /> */}
+          {/* <Route path="/servicios/consultoria" element={<Consultoria />} /> */}
+          {/* <Route path="/servicios/transformacion" element={<Transformacion />} /> */}
+          {/* <Route path="/testimonios" element={<Testimonios />} /> */}
+          {/* <Route path="/sobre-nos" element={<SobreNos />} /> */}
+          {/* <Route path="/casos-de-exito" element={<CasosDeExito />} /> */}
+          {/* <Route path="/casos-de-exito/:id" element={<CasoDeExitoDetalle />} /> */}
+          
           <Route path="/contacto" element={<Contacto />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

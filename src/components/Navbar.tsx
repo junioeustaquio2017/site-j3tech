@@ -39,29 +39,34 @@ const Navbar = () => {
   const navItems = [{
     name: "Início",
     path: "/"
-  }, {
-    name: "Sobre Nós",
-    path: "/sobre-nosotros"
-  }, {
-    name: "Serviços",
-    path: "/servicios",
-    subItems: [{
-      name: "Implementação de Sistemas",
-      path: "/servicios/implementacion"
-    }, {
-      name: "Soluções de Automação",
-      path: "/servicios/automatizacion"
-    }, {
-      name: "Serviços de Consultoria",
-      path: "/servicios/consultoria"
-    }, {
-      name: "Transformação Digital",
-      path: "/servicios/transformacion"
-    }]
-  }, {
-    name: "Casos de Sucesso",
-    path: "/casos-de-exito"
-  }, {
+  }, 
+  // TEMPORARIAMENTE OCULTO - Descomentar para reativar
+  // {
+  //   name: "Sobre Nós",
+  //   path: "/sobre-nos"
+  // }, 
+  // {
+  //   name: "Serviços",
+  //   path: "/servicios",
+  //   subItems: [{
+  //     name: "Implementação de Sistemas",
+  //     path: "/servicios/implementacion"
+  //   }, {
+  //     name: "Soluções de Automação",
+  //     path: "/servicios/automatizacion"
+  //   }, {
+  //     name: "Serviços de Consultoria",
+  //     path: "/servicios/consultoria"
+  //   }, {
+  //     name: "Transformação Digital",
+  //     path: "/servicios/transformacion"
+  //   }]
+  // }, 
+  // {
+  //   name: "Casos de Sucesso",
+  //   path: "/casos-de-exito"
+  // },
+  {
     name: "Contato",
     path: "/contacto"
   }];

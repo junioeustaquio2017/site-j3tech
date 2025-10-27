@@ -9,18 +9,19 @@ import FooterLegal from "./footer/FooterLegal";
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   
+  // TEMPORARIAMENTE OCULTO - Descomentar para reativar
   const footerLinks = {
-    services: [
-      { name: "Implementação de Sistemas", path: "/servicios/implementacion" },
-      { name: "Automação de Processos", path: "/servicios/automatizacion" },
-      { name: "Consultoria Empresarial", path: "/servicios/consultoria" },
-      { name: "Transformação Digital", path: "/servicios/transformacion" }
-    ],
-    company: [
-      { name: "Sobre Nós", path: "/sobre-nosotros" },
-      { name: "Casos de Sucesso", path: "/casos-de-exito" },
-      { name: "Depoimentos", path: "/testimonios" }
-    ],
+    // services: [
+    //   { name: "Implementação de Sistemas", path: "/servicios/implementacion" },
+    //   { name: "Automação de Processos", path: "/servicios/automatizacion" },
+    //   { name: "Consultoria Empresarial", path: "/servicios/consultoria" },
+    //   { name: "Transformação Digital", path: "/servicios/transformacion" }
+    // ],
+    // company: [
+    //   { name: "Sobre Nós", path: "/sobre-nos" },
+    //   { name: "Casos de Sucesso", path: "/casos-de-exito" },
+    //   { name: "Depoimentos", path: "/testimonios" }
+    // ],
     legal: [
       { name: "Política de Privacidade", path: "/legal/privacidad" },
       { name: "Termos de Serviço", path: "/legal/terminos" },
@@ -37,15 +38,16 @@ const Footer = () => {
         <FooterNewsletter />
         
         {/* Main footer content */}
-        <div className="py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Company info */}
           <FooterContactInfo />
           
+          {/* TEMPORARIAMENTE OCULTO - Descomentar para reativar */}
           {/* Service Links */}
-          <FooterLinks title="Serviços" links={footerLinks.services} />
+          {/* <FooterLinks title="Serviços" links={footerLinks.services} /> */}
           
           {/* Company Links */}
-          <FooterLinks title="Empresa" links={footerLinks.company} />
+          {/* <FooterLinks title="Empresa" links={footerLinks.company} /> */}
         </div>
         
         {/* Bottom bar */}
