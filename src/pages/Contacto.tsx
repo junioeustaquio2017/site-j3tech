@@ -2,8 +2,8 @@ import React from "react";
 import PageLayout from "@/components/layout/PageLayout";
 import PageHeader from "@/components/layout/PageHeader";
 import ContactInfo from "@/components/contacto/ContactInfo";
-import AnalysisForm from "@/components/contacto/AnalysisForm";
 import ContactBenefits from "@/components/contacto/ContactBenefits";
+import ProcessSection from "@/components/ProcessSection";
 
 const Contacto = () => {
   return (
@@ -17,20 +17,20 @@ const Contacto = () => {
         ]}
       />
       
-      {/* Two Column Layout - Form and Contact Info */}
+      {/* Contact Info - Single Column */}
       <section className="section-main py-16">
         <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-8">
-              <AnalysisForm />
-              <ContactInfo />
-            </div>
+          <div className="max-w-3xl mx-auto">
+            <ContactInfo />
           </div>
         </div>
       </section>
       
       {/* Benefits Section */}
       <ContactBenefits />
+      
+      {/* Process Section */}
+      <ProcessSection />
     </PageLayout>
   );
 };
