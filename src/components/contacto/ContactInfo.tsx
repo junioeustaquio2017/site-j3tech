@@ -1,12 +1,6 @@
 import React, { useState } from "react";
-import { Phone, Mail, MapPin, MessageCircle, Copy, Check } from "lucide-react";
+import { Mail, MapPin, MessageCircle, Copy, Check } from "lucide-react";
 import { toast } from "sonner";
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from "@/components/ui/tooltip";
 
 const ContactInfo = () => {
   const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
@@ -21,15 +15,6 @@ const ContactInfo = () => {
       copyable: false,
     },
     {
-      icon: Phone,
-      title: "Telefone",
-      content: "+54 299 527 1420",
-      href: "tel:+542995271420",
-      color: "purple" as const,
-      copyable: true,
-      copyValue: "+542995271420",
-    },
-    {
       icon: MessageCircle,
       title: "WhatsApp",
       content: "+55 (31) 98827-2864",
@@ -37,7 +22,6 @@ const ContactInfo = () => {
       color: "green" as const,
       copyable: true,
       copyValue: "+5531988272864",
-      tooltip: "Se o link não funcionar, copie o número e adicione manualmente no WhatsApp",
     },
     {
       icon: MapPin,
@@ -79,25 +63,14 @@ const ContactInfo = () => {
           
           const content = item.href ? (
             <div className="flex items-center gap-2">
-              <TooltipProvider>
-                <Tooltip>
-                  <TooltipTrigger asChild>
-                    <a
-                      href={item.href}
-                      target={item.href.startsWith("http") ? "_blank" : undefined}
-                      rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                      className={`text-foreground hover:${colors.text} transition-colors`}
-                    >
-                      {item.content}
-                    </a>
-                  </TooltipTrigger>
-                  {item.tooltip && (
-                    <TooltipContent>
-                      <p className="max-w-xs">{item.tooltip}</p>
-                    </TooltipContent>
-                  )}
-                </Tooltip>
-              </TooltipProvider>
+              <a
+                href={item.href}
+                target={item.href.startsWith("http") ? "_blank" : undefined}
+                rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                className={`text-foreground hover:${colors.text} transition-colors`}
+              >
+                {item.content}
+              </a>
               {item.copyable && item.copyValue && (
                 <button
                   onClick={() => handleCopy(item.copyValue!, index)}
