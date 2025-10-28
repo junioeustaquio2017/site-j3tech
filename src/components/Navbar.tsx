@@ -39,6 +39,10 @@ const Navbar = () => {
   const navItems = [{
     name: "Início",
     path: "/"
+  },
+  {
+    name: "Agentes IA",
+    path: "/agentes"
   }, 
   // TEMPORARIAMENTE OCULTO - Descomentar para reativar
   // {

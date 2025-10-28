@@ -5,6 +5,7 @@ import HeroSection from "@/components/HeroSection";
 import ServicesSection from "@/components/ServicesSection";
 import TechStackSection from "@/components/TechStackSection";
 import UseCasesSection from "@/components/UseCasesSection";
+import AgentTypesSection from "@/components/AgentTypesSection";
 import InteractiveDemoSection from "@/components/InteractiveDemoSection";
 import TeamSection from "@/components/TeamSection";
 import StatsSection from "@/components/StatsSection";
@@ -46,6 +47,9 @@ const Index = () => {
       
       {/* Use Cases Section */}
       <UseCasesSection />
+      
+      {/* Agent Types Section */}
+      <AgentTypesSection />
       
       {/* TEMPORARIAMENTE OCULTO - Descomentar para reativar */}
       {/* Tech Stack Section */}
