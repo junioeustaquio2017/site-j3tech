@@ -1,8 +1,6 @@
-
 import React, { useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown, Bot, Sparkles, TrendingUp, Brain, CheckCircle, Zap } from "lucide-react";
 import { Link } from "react-router-dom";
-
 const HeroSection = () => {
   const heroRef = useRef<HTMLDivElement>(null);
   const [isAnimating, setIsAnimating] = useState(false);
@@ -11,7 +9,6 @@ const HeroSection = () => {
   useEffect(() => {
     setIsAnimating(true);
   }, []);
-
   const scrollToNextSection = () => {
     const nextSection = document.getElementById('services');
     if (nextSection) {
@@ -21,12 +18,7 @@ const HeroSection = () => {
       });
     }
   };
-
-  return (
-    <div 
-      ref={heroRef}
-      className="min-h-[90vh] relative flex items-center overflow-hidden bg-zinc-950"
-    >
+  return <div ref={heroRef} className="min-h-[90vh] relative flex items-center overflow-hidden bg-zinc-950">
       {/* AI-themed background */}
       <div className="absolute inset-0 bg-gradient-to-br from-blue-950/20 via-purple-950/20 to-zinc-950"></div>
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -43,7 +35,7 @@ const HeroSection = () => {
               Softhouse Especializada em IA • Agentes Inteligentes
             </span>
             
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight animate-fade-in">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight animate-fade-in">
               Construímos{" "}
               <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-green-400 bg-clip-text text-transparent">
                 Agentes Inteligentes
@@ -51,7 +43,7 @@ const HeroSection = () => {
               {" "}que Revolucionam seu Negócio
             </h1>
             
-            <p className="text-base text-zinc-400 leading-relaxed animate-fade-in">
+            <p className="text-lg text-zinc-400 leading-relaxed animate-fade-in">
               Desenvolvemos agentes de IA customizados que automatizam processos, analisam dados e tomam decisões inteligentes. Do atendimento ao cliente até análise de documentos complexos, nossa tecnologia trabalha 24/7 para você.
             </p>
             
@@ -65,25 +57,16 @@ const HeroSection = () => {
                 <TrendingUp className="text-purple-400 mr-2" size={20} />
                 <span className="text-sm text-zinc-300">100% Automação Possível</span>
               </div>
-              <div className="flex items-center">
-                <Zap className="text-green-400 mr-2" size={20} />
-                <span className="text-sm text-zinc-300">Deploy em 48h</span>
-              </div>
+              
             </div>
             
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in">
-              <Link 
-                to="/contacto"
-                className="px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-blue-500/50 transition-all inline-flex items-center justify-center group"
-              >
+              <Link to="/contacto" className="px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-blue-500/50 transition-all inline-flex items-center justify-center group">
                 Agendar Demo de Agente IA
                 <ArrowRight size={20} className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
-              <Link 
-                to="/contacto"
-                className="px-8 py-4 bg-zinc-800 hover:bg-zinc-700 text-zinc-100 border border-zinc-600 font-semibold rounded-lg shadow-md hover:shadow-lg transition-all inline-flex items-center justify-center"
-              >
+              <Link to="/contacto" className="px-8 py-4 bg-zinc-800 hover:bg-zinc-700 text-zinc-100 border border-zinc-600 font-semibold rounded-lg shadow-md hover:shadow-lg transition-all inline-flex items-center justify-center">
                 Ver Casos de Uso
               </Link>
             </div>
@@ -114,28 +97,44 @@ const HeroSection = () => {
               </div>
 
               {/* Orbiting nodes */}
-              <div className="absolute top-1/4 left-1/4 w-20 h-20 rounded-xl bg-gradient-to-br from-green-500 to-emerald-600 shadow-lg shadow-green-500/30 flex items-center justify-center animate-float" style={{ animationDelay: '0s' }}>
+              <div className="absolute top-1/4 left-1/4 w-20 h-20 rounded-xl bg-gradient-to-br from-green-500 to-emerald-600 shadow-lg shadow-green-500/30 flex items-center justify-center animate-float" style={{
+              animationDelay: '0s'
+            }}>
                 <CheckCircle className="text-white w-10 h-10" />
               </div>
 
-              <div className="absolute top-1/4 right-1/4 w-20 h-20 rounded-xl bg-gradient-to-br from-purple-500 to-pink-600 shadow-lg shadow-purple-500/30 flex items-center justify-center animate-float" style={{ animationDelay: '1s' }}>
+              <div className="absolute top-1/4 right-1/4 w-20 h-20 rounded-xl bg-gradient-to-br from-purple-500 to-pink-600 shadow-lg shadow-purple-500/30 flex items-center justify-center animate-float" style={{
+              animationDelay: '1s'
+            }}>
                 <Sparkles className="text-white w-10 h-10" />
               </div>
 
-              <div className="absolute bottom-1/4 left-1/3 w-20 h-20 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 shadow-lg shadow-blue-500/30 flex items-center justify-center animate-float" style={{ animationDelay: '2s' }}>
+              <div className="absolute bottom-1/4 left-1/3 w-20 h-20 rounded-xl bg-gradient-to-br from-blue-500 to-cyan-600 shadow-lg shadow-blue-500/30 flex items-center justify-center animate-float" style={{
+              animationDelay: '2s'
+            }}>
                 <TrendingUp className="text-white w-10 h-10" />
               </div>
 
-              <div className="absolute bottom-1/3 right-1/4 w-20 h-20 rounded-xl bg-gradient-to-br from-orange-500 to-red-600 shadow-lg shadow-orange-500/30 flex items-center justify-center animate-float" style={{ animationDelay: '1.5s' }}>
+              <div className="absolute bottom-1/3 right-1/4 w-20 h-20 rounded-xl bg-gradient-to-br from-orange-500 to-red-600 shadow-lg shadow-orange-500/30 flex items-center justify-center animate-float" style={{
+              animationDelay: '1.5s'
+            }}>
                 <Brain className="text-white w-10 h-10" />
               </div>
 
               {/* Connection lines */}
-              <svg className="absolute inset-0 w-full h-full" style={{ zIndex: 1 }}>
+              <svg className="absolute inset-0 w-full h-full" style={{
+              zIndex: 1
+            }}>
                 <line x1="50%" y1="50%" x2="25%" y2="25%" stroke="url(#gradient1)" strokeWidth="2" strokeDasharray="4,4" className="animate-pulse" />
-                <line x1="50%" y1="50%" x2="75%" y2="25%" stroke="url(#gradient2)" strokeWidth="2" strokeDasharray="4,4" className="animate-pulse" style={{ animationDelay: '0.5s' }} />
-                <line x1="50%" y1="50%" x2="40%" y2="75%" stroke="url(#gradient3)" strokeWidth="2" strokeDasharray="4,4" className="animate-pulse" style={{ animationDelay: '1s' }} />
-                <line x1="50%" y1="50%" x2="75%" y2="65%" stroke="url(#gradient4)" strokeWidth="2" strokeDasharray="4,4" className="animate-pulse" style={{ animationDelay: '1.5s' }} />
+                <line x1="50%" y1="50%" x2="75%" y2="25%" stroke="url(#gradient2)" strokeWidth="2" strokeDasharray="4,4" className="animate-pulse" style={{
+                animationDelay: '0.5s'
+              }} />
+                <line x1="50%" y1="50%" x2="40%" y2="75%" stroke="url(#gradient3)" strokeWidth="2" strokeDasharray="4,4" className="animate-pulse" style={{
+                animationDelay: '1s'
+              }} />
+                <line x1="50%" y1="50%" x2="75%" y2="65%" stroke="url(#gradient4)" strokeWidth="2" strokeDasharray="4,4" className="animate-pulse" style={{
+                animationDelay: '1.5s'
+              }} />
                 <defs>
                   <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stopColor="#3b82f6" stopOpacity="0.5" />
@@ -171,8 +170,6 @@ const HeroSection = () => {
           <ChevronDown size={20} className="group-hover:text-blue-400 transition-colors" />
         </button>
       </div>
-    </div>
-  );
+    </div>;
 };
-
 export default HeroSection;
