@@ -43,7 +43,7 @@ const HeroSection = () => {
               Softhouse Especializada em IA • Agentes Inteligentes
             </span>
             
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight animate-fade-in">
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight animate-fade-in">
               Construímos{" "}
               <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-green-400 bg-clip-text text-transparent">
                 Agentes Inteligentes
@@ -51,7 +51,7 @@ const HeroSection = () => {
               {" "}que Revolucionam seu Negócio
             </h1>
             
-            <p className="text-lg text-zinc-400 leading-relaxed animate-fade-in">
+            <p className="text-base text-zinc-400 leading-relaxed animate-fade-in">
               Desenvolvemos agentes de IA customizados que automatizam processos, analisam dados e tomam decisões inteligentes. Do atendimento ao cliente até análise de documentos complexos, nossa tecnologia trabalha 24/7 para você.
             </p>
             

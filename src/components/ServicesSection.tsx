@@ -45,8 +45,8 @@ const ServicesSection = () => {
           <span className="inline-block px-3 py-1 bg-exertion-100 dark:bg-exertion-900/30 text-exertion-600 dark:text-exertion-400 rounded-full text-sm font-medium mb-4">
             Nossas Especialidades
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Especialistas em Sistemas de Gestão Empresarial</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Especialistas em Sistemas de Gestão Empresarial</h2>
+          <p className="text-base text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
             Ajudamos empresas de todos os setores a implementar, melhorar, digitalizar e automatizar seus sistemas de gestão.
             Desde a primeira etapa até a otimização total, projetamos soluções sob medida para que sua operação seja mais eficiente, escalável e competitiva.
           </p>
@@ -66,8 +66,8 @@ const ServicesSection = () => {
                     <service.icon size={24} />
                   </div>
                 </div>
-                <h3 className="text-xl font-semibold mb-3">{service.title}</h3>
-                <p className="text-gray-600 dark:text-gray-400 mb-4">{service.description}</p>
+                <h3 className="text-lg font-semibold mb-3">{service.title}</h3>
+                <p className="text-sm text-gray-600 dark:text-gray-400 mb-4">{service.description}</p>
                 <ul className="space-y-2">
                   {service.features.map((feature, idx) => (
                     <li key={idx} className="flex items-center text-sm text-gray-700 dark:text-gray-300">

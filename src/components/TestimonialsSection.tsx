@@ -23,8 +23,8 @@ const TestimonialsSection = () => {
           <span className="inline-block px-3 py-1 bg-exertion-900/30 text-exertion-400 rounded-full text-sm font-medium mb-4">
             Casos de Éxito
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Lo Que Dicen Nuestros Clientes</h2>
-          <p className="text-lg text-zinc-400 max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Lo Que Dicen Nuestros Clientes</h2>
+          <p className="text-base text-zinc-400 max-w-3xl mx-auto">
             Descubre cómo nuestras soluciones empresariales han ayudado a negocios como el tuyo a lograr resultados notables.
           </p>
         </div>

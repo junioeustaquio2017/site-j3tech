@@ -68,7 +68,7 @@ const Stat: React.FC<StatProps> = ({
           <Icon size={24} />
         </div>
         <div>
-          <div className="text-3xl font-bold mb-1 flex items-end">
+          <div className="text-2xl font-bold mb-1 flex items-end">
             <span>{displayValue}</span>
             <span>{suffix}</span>
           </div>
@@ -125,8 +125,8 @@ const StatsSection = () => {
           <span className="inline-block px-3 py-1 bg-exertion-900/30 text-exertion-400 rounded-full text-sm font-medium mb-4">
             Nuestro Impacto
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Historial Comprobado</h2>
-          <p className="text-lg text-zinc-400 max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Historial Comprobado</h2>
+          <p className="text-base text-zinc-400 max-w-3xl mx-auto">
             Nuestro éxito se mide por el éxito de nuestros clientes. Aquí tienes un vistazo a nuestros logros.
           </p>
         </div>

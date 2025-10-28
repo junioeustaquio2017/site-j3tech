@@ -93,8 +93,8 @@ const UseCasesSection = () => {
           <span className="inline-block px-3 py-1 bg-green-500/10 text-green-400 rounded-full text-sm font-medium mb-4">
             Casos de Uso
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Agentes para Cada Necessidade</h2>
-          <p className="text-lg text-zinc-400 max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Agentes para Cada Necessidade</h2>
+          <p className="text-base text-zinc-400 max-w-3xl mx-auto">
             Desenvolvemos agentes inteligentes customizados para resolver problemas reais do seu negócio.
           </p>
         </div>
@@ -114,7 +114,7 @@ const UseCasesSection = () => {
                   <Icon size={32} />
                 </div>
                 
-                <h3 className="text-2xl font-bold mb-3 text-zinc-100">{useCase.title}</h3>
+                <h3 className="text-xl font-bold mb-3 text-zinc-100">{useCase.title}</h3>
                 <p className="text-zinc-400 mb-6">{useCase.description}</p>
                 
                 <ul className="space-y-3 mb-6">

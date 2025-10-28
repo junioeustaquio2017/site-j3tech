@@ -53,8 +53,8 @@ const TechStackSection = () => {
           <span className="inline-block px-3 py-1 bg-blue-500/10 text-blue-400 rounded-full text-sm font-medium mb-4">
             Nossa Stack Tecnológica
           </span>
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">Tecnologias de Ponta</h2>
-          <p className="text-lg text-zinc-400 max-w-3xl mx-auto">
+          <h2 className="text-2xl md:text-3xl font-bold mb-4">Tecnologias de Ponta</h2>
+          <p className="text-base text-zinc-400 max-w-3xl mx-auto">
             Utilizamos as melhores ferramentas e frameworks para construir agentes inteligentes que realmente funcionam.
           </p>
         </div>
@@ -62,7 +62,7 @@ const TechStackSection = () => {
         <div className="space-y-12">
           {technologies.map((tech, idx) => (
             <div key={idx} className="animate-fade-in" style={{ animationDelay: `${idx * 0.1}s` }}>
-              <h3 className="text-xl font-semibold mb-6 text-blue-400">{tech.category}</h3>
+              <h3 className="text-lg font-semibold mb-6 text-blue-400">{tech.category}</h3>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 {tech.items.map((item, itemIdx) => {
                   const Icon = item.icon;
