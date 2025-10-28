@@ -6,7 +6,6 @@ import ServicesSection from "@/components/ServicesSection";
 import TechStackSection from "@/components/TechStackSection";
 import UseCasesSection from "@/components/UseCasesSection";
 import InteractiveDemoSection from "@/components/InteractiveDemoSection";
-import ContactSection from "@/components/ContactSection";
 import TeamSection from "@/components/TeamSection";
 import StatsSection from "@/components/StatsSection";
 import LatestClientsSection from "@/components/LatestClientsSection";
@@ -60,9 +59,6 @@ const Index = () => {
       
       {/* Team Section */}
       {/* <TeamSection /> */}
-      
-      {/* Contact Section */}
-      <ContactSection />
       
       {/* Visit Counter */}
       <VisitCounter />

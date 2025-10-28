@@ -1,5 +1,4 @@
 import React from "react";
-import FooterNewsletter from "./footer/FooterNewsletter";
 import FooterContactInfo from "./footer/FooterContactInfo";
 import FooterLinks from "./footer/FooterLinks";
 import FooterSocial from "./footer/FooterSocial";
@@ -39,9 +38,6 @@ const Footer = () => {
   };
   return <footer className="bg-zinc-900 dark:bg-zinc-950 border-t border-zinc-800 dark:border-zinc-800">
       <div className="container mx-auto px-4">
-        {/* Top section with newsletter */}
-        <FooterNewsletter />
-        
         {/* Main footer content */}
         <div className="py-12 grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Company info */}

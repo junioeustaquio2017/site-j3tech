@@ -3,7 +3,6 @@ import React from "react";
 import { 
   Settings, 
   TrendingUp, 
-  Smartphone, 
   Zap
 } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -22,13 +21,6 @@ const servicesData = [
     icon: TrendingUp,
     color: "from-green-500 to-teal-500",
     features: ["Análise de desempenho", "Otimização de processos", "Monitoramento constante"]
-  },
-  {
-    title: "Digitalização Inteligente",
-    description: "Levamos suas operações ao mundo digital, passo a passo e com foco prático.",
-    icon: Smartphone,
-    color: "from-orange-500 to-amber-500",
-    features: ["Migração gradual", "Interfaces intuitivas", "Backup completo"]
   },
   {
     title: "Automação Eficiente",
