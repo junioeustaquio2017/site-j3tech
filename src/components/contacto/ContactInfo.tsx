@@ -26,7 +26,7 @@ const ContactInfo = () => {
     {
       icon: MapPin,
       title: "Localização",
-      content: "Neuquén Capital, Província de Neuquén, Argentina",
+      content: "Belo Horizonte, MG",
       href: null,
       color: "orange" as const,
       copyable: false,
