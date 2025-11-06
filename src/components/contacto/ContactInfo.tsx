@@ -9,8 +9,8 @@ const ContactInfo = () => {
     {
       icon: Mail,
       title: "E-mail",
-      content: "jcastro@exertionai.com",
-      href: "mailto:jcastro@exertionai.com",
+      content: "contato@j3techflow.com",
+      href: "mailto:contato@j3techflow.com",
       color: "blue" as const,
       copyable: false,
     },
