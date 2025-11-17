@@ -31,7 +31,7 @@ const HeroSection = () => {
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-center">
           {/* Content Section */}
           <div className="text-center lg:text-left space-y-6">
-            <span className="inline-block px-3 py-1 bg-blue-500/10 border border-blue-500/20 text-blue-400 rounded-full text-sm font-medium animate-fade-in">Desenvolvimento de Softwares & Automação com Agentes Inteligentes</span>
+            <span className="inline-block px-3 py-1 bg-blue-500/10 border border-blue-500/20 text-blue-400 rounded-full text-sm font-medium animate-fade-in">Consultoria e desenvolvendo de soluções personalizadas</span>
             
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight animate-fade-in">
               Construímos{" "}
