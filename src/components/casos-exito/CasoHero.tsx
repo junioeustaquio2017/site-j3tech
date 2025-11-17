@@ -24,7 +24,7 @@ const CasoHero = ({ title, date, readTime, industry }: CasoHeroProps) => {
           </Link>
           
           <div className="max-w-4xl">
-            <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">{title}</h1>
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-6">{title}</h1>
             
             <div className="flex flex-wrap justify-center gap-4 mb-6">
               <span className="inline-flex items-center text-white/80 text-sm">

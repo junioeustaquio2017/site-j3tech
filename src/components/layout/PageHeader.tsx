@@ -19,9 +19,9 @@ const PageHeader = ({ title, description, breadcrumbs = [] }: PageHeaderProps) =
     <section className="section-header py-14 text-white">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">{title}</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-4">{title}</h1>
           {description && (
-            <p className="text-xl mb-6">{description}</p>
+            <p className="text-lg mb-6">{description}</p>
           )}
           
           {breadcrumbs.length > 0 && (
