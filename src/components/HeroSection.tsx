@@ -42,21 +42,11 @@ const HeroSection = () => {
             </h1>
             
             <p className="text-lg text-zinc-400 leading-relaxed animate-fade-in">
-              Desenvolvemos agentes de IA customizados que automatizam processos, analisam dados e tomam decisões inteligentes. Do atendimento ao cliente até análise de documentos complexos, nossa tecnologia trabalha 24/7 para você.
+              Agentes de IA customizados que automatizam processos, analisam dados e tomam decisões inteligentes. Do atendimento ao cliente até análise de documentos complexos, nossa tecnologia trabalha 24/7 para você.
             </p>
             
             {/* Trust Indicators */}
-            <div className="flex flex-wrap gap-6 justify-center lg:justify-start animate-fade-in">
-              <div className="flex items-center">
-                <Brain className="text-blue-400 mr-2" size={20} />
-                <span className="text-sm text-zinc-300">+50 Agentes IA Criados</span>
-              </div>
-              <div className="flex items-center">
-                <TrendingUp className="text-purple-400 mr-2" size={20} />
-                <span className="text-sm text-zinc-300">100% Automação Possível</span>
-              </div>
-              
-            </div>
+            
             
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in">
@@ -74,16 +64,7 @@ const HeroSection = () => {
             </p>
 
             {/* Tech Badges */}
-            <div className="pt-4 animate-fade-in">
-              <p className="text-sm text-zinc-400 mb-4">Tecnologias que usamos</p>
-              <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
-                <span className="px-4 py-2 bg-zinc-800/50 border border-zinc-700 rounded-lg text-sm text-zinc-300">OpenAI GPT</span>
-                <span className="px-4 py-2 bg-zinc-800/50 border border-zinc-700 rounded-lg text-sm text-zinc-300">Google Gemini</span>
-                <span className="px-4 py-2 bg-zinc-800/50 border border-zinc-700 rounded-lg text-sm text-zinc-300">LangChain</span>
-                <span className="px-4 py-2 bg-zinc-800/50 border border-zinc-700 rounded-lg text-sm text-zinc-300">React</span>
-                <span className="px-4 py-2 bg-zinc-800/50 border border-zinc-700 rounded-lg text-sm text-zinc-300">Python</span>
-              </div>
-            </div>
+            
           </div>
 
           {/* Visual Section - AI Agent Visualization */}
