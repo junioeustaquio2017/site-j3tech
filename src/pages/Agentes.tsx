@@ -95,84 +95,84 @@ const Agentes = () => {
 
           {/* Popular Combinations Section */}
           <div className="mt-24">
-            <div className="text-center mb-12">
-              <div className="inline-block mb-4">
-                <span className="text-sm font-semibold text-exertion-400 uppercase tracking-wide px-4 py-2 bg-exertion-400/10 rounded-full border border-exertion-400/20">
-                  <Sparkles className="inline-block w-4 h-4 mr-2" />
+            <div className="text-center mb-8">
+              <div className="inline-block mb-3">
+                <span className="text-xs font-semibold text-exertion-400 uppercase tracking-wide px-3 py-1.5 bg-exertion-400/10 rounded-full border border-exertion-400/20">
+                  <Sparkles className="inline-block w-3.5 h-3.5 mr-1.5" />
                   Combos Populares
                 </span>
               </div>
-              <h2 className="text-3xl md:text-4xl font-bold text-zinc-100 mb-4">
+              <h2 className="text-2xl md:text-3xl font-bold text-zinc-100 mb-3">
                 Combinações de Agentes Mais Usadas
               </h2>
-              <p className="text-lg text-zinc-400">
+              <p className="text-base text-zinc-400">
                 Potencialize resultados combinando múltiplos agentes
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {/* Combo 1: Vendas Completo */}
-              <div className="bg-zinc-800 border border-zinc-700 rounded-xl p-8 hover:border-exertion-400/50 transition-all">
-                <div className="text-4xl mb-4">💰📊💸</div>
-                <h3 className="text-2xl font-bold text-zinc-100 mb-3">
+              <div className="bg-zinc-800 border border-zinc-700 rounded-xl p-5 hover:border-exertion-400/50 transition-all">
+                <div className="text-3xl mb-3">💰📊💸</div>
+                <h3 className="text-lg font-bold text-zinc-100 mb-2">
                   Vendas Completo
                 </h3>
-                <p className="text-zinc-400 mb-6">
+                <p className="text-zinc-400 text-sm mb-4">
                   Pipeline completo desde prospecção até fechamento e recuperação
                 </p>
-                <ul className="space-y-2 mb-6 text-sm text-zinc-300">
+                <ul className="space-y-1.5 mb-4 text-xs text-zinc-300">
                   <li>• Agente SDR</li>
                   <li>• Agente de Vendas</li>
                   <li>• Agente de Carrinho Abandonado</li>
                 </ul>
                 <Link to="/contacto">
-                  <Button className="w-full bg-green-600 hover:bg-green-700 text-white">
+                  <Button className="w-full bg-green-600 hover:bg-green-700 text-white text-sm py-2">
                     Conhecer Combo
-                    <ArrowRight className="ml-2 w-4 h-4" />
+                    <ArrowRight className="ml-2 w-3.5 h-3.5" />
                   </Button>
                 </Link>
               </div>
 
               {/* Combo 2: Suporte Total */}
-              <div className="bg-zinc-800 border border-zinc-700 rounded-xl p-8 hover:border-exertion-400/50 transition-all">
-                <div className="text-4xl mb-4">📞⚒️😃</div>
-                <h3 className="text-2xl font-bold text-zinc-100 mb-3">
+              <div className="bg-zinc-800 border border-zinc-700 rounded-xl p-5 hover:border-exertion-400/50 transition-all">
+                <div className="text-3xl mb-3">📞⚒️😃</div>
+                <h3 className="text-lg font-bold text-zinc-100 mb-2">
                   Suporte Total
                 </h3>
-                <p className="text-zinc-400 mb-6">
+                <p className="text-zinc-400 text-sm mb-4">
                   Atendimento completo com suporte técnico e sucesso do cliente
                 </p>
-                <ul className="space-y-2 mb-6 text-sm text-zinc-300">
+                <ul className="space-y-1.5 mb-4 text-xs text-zinc-300">
                   <li>• Agente de Atendimento</li>
                   <li>• Agente de Suporte Técnico</li>
                   <li>• Agente de Customer Success</li>
                 </ul>
                 <Link to="/contacto">
-                  <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white">
+                  <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white text-sm py-2">
                     Conhecer Combo
-                    <ArrowRight className="ml-2 w-4 h-4" />
+                    <ArrowRight className="ml-2 w-3.5 h-3.5" />
                   </Button>
                 </Link>
               </div>
 
               {/* Combo 3: Análise Completa */}
-              <div className="bg-zinc-800 border border-zinc-700 rounded-xl p-8 hover:border-exertion-400/50 transition-all">
-                <div className="text-4xl mb-4">📈🔍✍️</div>
-                <h3 className="text-2xl font-bold text-zinc-100 mb-3">
+              <div className="bg-zinc-800 border border-zinc-700 rounded-xl p-5 hover:border-exertion-400/50 transition-all">
+                <div className="text-3xl mb-3">📈🔍✍️</div>
+                <h3 className="text-lg font-bold text-zinc-100 mb-2">
                   Inteligência Completa
                 </h3>
-                <p className="text-zinc-400 mb-6">
+                <p className="text-zinc-400 text-sm mb-4">
                   Análise de dados, pesquisa e criação de conteúdo otimizado
                 </p>
-                <ul className="space-y-2 mb-6 text-sm text-zinc-300">
+                <ul className="space-y-1.5 mb-4 text-xs text-zinc-300">
                   <li>• Agente de Análise de Dados</li>
                   <li>• Agente de Pesquisa de Mercado</li>
                   <li>• Agente de Copywriting</li>
                 </ul>
                 <Link to="/contacto">
-                  <Button className="w-full bg-orange-600 hover:bg-orange-700 text-white">
+                  <Button className="w-full bg-orange-600 hover:bg-orange-700 text-white text-sm py-2">
                     Conhecer Combo
-                    <ArrowRight className="ml-2 w-4 h-4" />
+                    <ArrowRight className="ml-2 w-3.5 h-3.5" />
                   </Button>
                 </Link>
               </div>
@@ -180,20 +180,20 @@ const Agentes = () => {
           </div>
 
           {/* Custom CTA Section */}
-          <div className="mt-24 bg-gradient-to-r from-exertion-500/10 to-blue-600/10 border border-exertion-400/20 rounded-2xl p-12 text-center">
-            <h3 className="text-3xl font-bold text-zinc-100 mb-4">
+          <div className="mt-16 bg-gradient-to-r from-exertion-500/10 to-blue-600/10 border border-exertion-400/20 rounded-2xl p-8 text-center">
+            <h3 className="text-2xl font-bold text-zinc-100 mb-3">
               Não encontrou o que precisa?
             </h3>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">
+            <p className="text-base text-zinc-300 mb-6 max-w-2xl mx-auto">
               Criamos agentes de IA customizados para necessidades específicas do seu negócio
             </p>
             <Link to="/contacto">
               <Button
                 size="lg"
-                className="bg-exertion-500 hover:bg-exertion-600 text-white px-8 py-6 text-lg"
+                className="bg-exertion-500 hover:bg-exertion-600 text-white px-6 py-3 text-base"
               >
                 Solicitar Agente Customizado
-                <ArrowRight className="ml-2 w-5 h-5" />
+                <ArrowRight className="ml-2 w-4 h-4" />
               </Button>
             </Link>
           </div>
