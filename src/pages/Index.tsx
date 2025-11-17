@@ -39,7 +39,7 @@ const Index = () => {
       
       
       {/* Use Cases Section */}
-      <UseCasesSection />
+      
       
       {/* Agent Types Section */}
       <AgentTypesSection />
