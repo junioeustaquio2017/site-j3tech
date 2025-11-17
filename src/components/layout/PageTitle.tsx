@@ -22,11 +22,11 @@ const PageTitle = ({
 
   return (
     <div className={`mb-8 ${alignClass[align]} ${className}`}>
-      <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-3 text-gradient">
+      <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-3 text-gradient">
         {title}
       </h1>
       {subtitle && (
-        <p className="text-lg text-zinc-400 max-w-3xl mx-auto">
+        <p className="text-base text-zinc-400 max-w-3xl mx-auto">
           {subtitle}
         </p>
       )}
