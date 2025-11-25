@@ -55,7 +55,7 @@ const Footer = () => {
         <div className="py-6 border-t border-zinc-800 dark:border-zinc-800">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-zinc-500 dark:text-zinc-500 text-sm mb-4 md:mb-0">
-              © {currentYear} Exertion Solutions. Todos os direitos reservados.
+              © {currentYear} J3 Consultoria - CNPJ: 25.498.024/0001-43. Todos os direitos reservados.
             </div>
             
             <FooterSocial />
