@@ -59,9 +59,7 @@ const HeroSection = () => {
               </Link>
             </div>
             
-            <p className="text-sm text-zinc-500 animate-fade-in">
-              Demo gratuita de 30 minutos • Análise de viabilidade • Prova de conceito em 48h
-            </p>
+            
 
             {/* Tech Badges */}
             
