@@ -19,6 +19,8 @@ import CasoDeExitoDetalle from "./pages/CasoDeExitoDetalle";
 import Agentes from "./pages/Agentes";
 import LGPD from "./pages/LGPD";
 import PoliticaPrivacidade from "./pages/PoliticaPrivacidade";
+import TermosServico from "./pages/TermosServico";
+import PoliticaCookies from "./pages/PoliticaCookies";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -67,6 +69,8 @@ const App = () => (
           <Route path="/agentes" element={<Agentes />} />
           <Route path="/legal/gdpr" element={<LGPD />} />
           <Route path="/legal/privacidad" element={<PoliticaPrivacidade />} />
+          <Route path="/legal/terminos" element={<TermosServico />} />
+          <Route path="/legal/cookies" element={<PoliticaCookies />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
