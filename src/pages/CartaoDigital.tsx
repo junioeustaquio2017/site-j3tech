@@ -1,0 +1,210 @@
+import React, { useState } from "react";
+import { Mail, Phone, MapPin, Globe, Linkedin, Download, Share2, Copy, Check } from "lucide-react";
+import { QRCodeSVG } from "qrcode.react";
+import { Button } from "@/components/ui/button";
+import { toast } from "sonner";
+
+const CartaoDigital = () => {
+  const [copied, setCopied] = useState(false);
+  
+  const contactInfo = {
+    name: "J3 TechFlow",
+    title: "Transformação Digital & Automação",
+    email: "contato@j3techflow.com",
+    phone: "+55 (31) 98827-2864",
+    whatsapp: "5531988272864",
+    location: "Belo Horizonte, MG",
+    website: "https://j3techflow.com",
+    linkedin: "https://linkedin.com/company/j3techflow",
+  };
+
+  const currentUrl = window.location.href;
+
+  const handleShare = async () => {
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: `${contactInfo.name} - Cartão Digital`,
+          text: `Entre em contato com ${contactInfo.name}`,
+          url: currentUrl,
+        });
+      } catch (err) {
+        console.log("Erro ao compartilhar:", err);
+      }
+    } else {
+      handleCopyLink();
+    }
+  };
+
+  const handleCopyLink = () => {
+    navigator.clipboard.writeText(currentUrl);
+    setCopied(true);
+    toast.success("Link copiado para a área de transferência!");
+    setTimeout(() => setCopied(false), 2000);
+  };
+
+  const handleDownloadVCard = () => {
+    const vcard = `BEGIN:VCARD
+VERSION:3.0
+FN:${contactInfo.name}
+ORG:${contactInfo.name}
+TITLE:${contactInfo.title}
+TEL;TYPE=CELL:${contactInfo.phone}
+EMAIL:${contactInfo.email}
+URL:${contactInfo.website}
+ADR;TYPE=WORK:;;${contactInfo.location};;;Brasil
+END:VCARD`;
+
+    const blob = new Blob([vcard], { type: "text/vcard" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "j3techflow.vcf";
+    a.click();
+    URL.revokeObjectURL(url);
+    toast.success("Contato baixado com sucesso!");
+  };
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 flex items-center justify-center p-4">
+      {/* Animated Background */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl animate-pulse" />
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse delay-1000" />
+      </div>
+
+      <div className="relative w-full max-w-md">
+        {/* Card Container */}
+        <div className="bg-gradient-to-br from-slate-800/90 to-slate-900/90 backdrop-blur-xl rounded-3xl shadow-2xl border border-cyan-500/20 overflow-hidden">
+          
+          {/* Header with gradient */}
+          <div className="relative h-32 bg-gradient-to-r from-cyan-600 via-blue-600 to-cyan-500">
+            <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSAxMCAwIEwgMCAwIDAgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiBzdHJva2Utd2lkdGg9IjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')] opacity-30" />
+            <div className="absolute -bottom-12 left-1/2 -translate-x-1/2">
+              <div className="w-24 h-24 bg-gradient-to-br from-cyan-400 to-blue-600 rounded-2xl flex items-center justify-center shadow-xl border-4 border-slate-800">
+                <span className="text-3xl font-bold text-white">J3</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Content */}
+          <div className="pt-16 pb-8 px-6">
+            {/* Name and Title */}
+            <div className="text-center mb-8">
+              <h1 className="text-2xl font-bold text-white mb-1">{contactInfo.name}</h1>
+              <p className="text-cyan-400 font-medium">{contactInfo.title}</p>
+            </div>
+
+            {/* Contact Links */}
+            <div className="space-y-3 mb-8">
+              <a
+                href={`mailto:${contactInfo.email}`}
+                className="flex items-center gap-4 p-3 rounded-xl bg-slate-800/50 hover:bg-slate-700/50 transition-colors group"
+              >
+                <div className="w-10 h-10 bg-blue-500/20 rounded-lg flex items-center justify-center group-hover:bg-blue-500/30 transition-colors">
+                  <Mail className="w-5 h-5 text-blue-400" />
+                </div>
+                <div>
+                  <p className="text-xs text-slate-400">E-mail</p>
+                  <p className="text-white">{contactInfo.email}</p>
+                </div>
+              </a>
+
+              <a
+                href={`https://wa.me/${contactInfo.whatsapp}?text=Olá,%20gostaria%20de%20mais%20informações`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 p-3 rounded-xl bg-slate-800/50 hover:bg-slate-700/50 transition-colors group"
+              >
+                <div className="w-10 h-10 bg-green-500/20 rounded-lg flex items-center justify-center group-hover:bg-green-500/30 transition-colors">
+                  <Phone className="w-5 h-5 text-green-400" />
+                </div>
+                <div>
+                  <p className="text-xs text-slate-400">WhatsApp</p>
+                  <p className="text-white">{contactInfo.phone}</p>
+                </div>
+              </a>
+
+              <a
+                href={contactInfo.website}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 p-3 rounded-xl bg-slate-800/50 hover:bg-slate-700/50 transition-colors group"
+              >
+                <div className="w-10 h-10 bg-cyan-500/20 rounded-lg flex items-center justify-center group-hover:bg-cyan-500/30 transition-colors">
+                  <Globe className="w-5 h-5 text-cyan-400" />
+                </div>
+                <div>
+                  <p className="text-xs text-slate-400">Website</p>
+                  <p className="text-white">j3techflow.com</p>
+                </div>
+              </a>
+
+              <div className="flex items-center gap-4 p-3 rounded-xl bg-slate-800/50">
+                <div className="w-10 h-10 bg-orange-500/20 rounded-lg flex items-center justify-center">
+                  <MapPin className="w-5 h-5 text-orange-400" />
+                </div>
+                <div>
+                  <p className="text-xs text-slate-400">Localização</p>
+                  <p className="text-white">{contactInfo.location}</p>
+                </div>
+              </div>
+            </div>
+
+            {/* QR Code Section */}
+            <div className="bg-white rounded-2xl p-4 mb-6 mx-auto w-fit">
+              <QRCodeSVG
+                value={currentUrl}
+                size={150}
+                level="H"
+                includeMargin={false}
+                fgColor="#0f172a"
+              />
+            </div>
+            <p className="text-center text-slate-400 text-sm mb-6">
+              Escaneie para abrir este cartão
+            </p>
+
+            {/* Action Buttons */}
+            <div className="grid grid-cols-2 gap-3">
+              <Button
+                onClick={handleDownloadVCard}
+                className="bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white rounded-xl h-12"
+              >
+                <Download className="w-4 h-4 mr-2" />
+                Salvar Contato
+              </Button>
+              <Button
+                onClick={handleShare}
+                variant="outline"
+                className="border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/10 rounded-xl h-12"
+              >
+                {copied ? <Check className="w-4 h-4 mr-2" /> : <Share2 className="w-4 h-4 mr-2" />}
+                {copied ? "Copiado!" : "Compartilhar"}
+              </Button>
+            </div>
+
+            {/* Social Links */}
+            <div className="flex justify-center gap-4 mt-6">
+              <a
+                href={contactInfo.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-slate-700/50 hover:bg-blue-600/30 rounded-lg flex items-center justify-center transition-colors"
+              >
+                <Linkedin className="w-5 h-5 text-slate-300" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {/* Footer */}
+        <p className="text-center text-slate-500 text-xs mt-6">
+          © 2024 J3 TechFlow • Transformação Digital
+        </p>
+      </div>
+    </div>
+  );
+};
+
+export default CartaoDigital;
