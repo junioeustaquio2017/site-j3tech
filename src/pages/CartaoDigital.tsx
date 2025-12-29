@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Mail, Phone, MapPin, Globe, Linkedin, Download, Share2, Copy, Check } from "lucide-react";
+import { Mail, Phone, MapPin, Globe, Instagram, Download, Share2, Copy, Check } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
@@ -9,13 +9,13 @@ const CartaoDigital = () => {
   
   const contactInfo = {
     name: "J3 TechFlow",
-    title: "Transformação Digital & Automação",
+    title: "Transformação Digital, Automação & IA",
     email: "contato@j3techflow.com",
     phone: "+55 (31) 98827-2864",
     whatsapp: "5531988272864",
     location: "Belo Horizonte, MG",
     website: "https://j3techflow.com",
-    linkedin: "https://linkedin.com/company/j3techflow",
+    instagram: "https://instagram.com/j3techflow",
   };
 
   const currentUrl = window.location.href;
@@ -154,7 +154,7 @@ END:VCARD`;
             {/* QR Code Section */}
             <div className="bg-white rounded-2xl p-4 mb-6 mx-auto w-fit">
               <QRCodeSVG
-                value={currentUrl}
+                value={contactInfo.website}
                 size={150}
                 level="H"
                 includeMargin={false}
@@ -162,7 +162,7 @@ END:VCARD`;
               />
             </div>
             <p className="text-center text-slate-400 text-sm mb-6">
-              Escaneie para abrir este cartão
+              Escaneie para acessar o site
             </p>
 
             {/* Action Buttons */}
@@ -187,12 +187,12 @@ END:VCARD`;
             {/* Social Links */}
             <div className="flex justify-center gap-4 mt-6">
               <a
-                href={contactInfo.linkedin}
+                href={contactInfo.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 bg-slate-700/50 hover:bg-blue-600/30 rounded-lg flex items-center justify-center transition-colors"
+                className="w-10 h-10 bg-slate-700/50 hover:bg-pink-600/30 rounded-lg flex items-center justify-center transition-colors"
               >
-                <Linkedin className="w-5 h-5 text-slate-300" />
+                <Instagram className="w-5 h-5 text-slate-300" />
               </a>
             </div>
           </div>
