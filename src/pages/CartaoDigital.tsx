@@ -1,11 +1,14 @@
-import React, { useState } from "react";
-import { Mail, Phone, MapPin, Globe, Instagram, Download, Share2, Copy, Check } from "lucide-react";
+import React, { useState, useRef } from "react";
+import { Mail, Phone, MapPin, Globe, Instagram, Download, Share2, Copy, Check, FileDown } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
+import jsPDF from "jspdf";
 
 const CartaoDigital = () => {
   const [copied, setCopied] = useState(false);
+  const [generatingPdf, setGeneratingPdf] = useState(false);
+  const qrRef = useRef<SVGSVGElement>(null);
   
   const contactInfo = {
     name: "J3 TechFlow",
@@ -63,6 +66,81 @@ END:VCARD`;
     a.click();
     URL.revokeObjectURL(url);
     toast.success("Contato baixado com sucesso!");
+  };
+
+  const handleDownloadPDF = async () => {
+    setGeneratingPdf(true);
+    try {
+      const pdf = new jsPDF({
+        orientation: "landscape",
+        unit: "mm",
+        format: [89, 51], // Tamanho padrão cartão de visitas
+      });
+
+      // Background
+      pdf.setFillColor(15, 23, 42); // slate-900
+      pdf.rect(0, 0, 89, 51, "F");
+
+      // Header gradient bar
+      pdf.setFillColor(8, 145, 178); // cyan-600
+      pdf.rect(0, 0, 89, 15, "F");
+
+      // Logo circle
+      pdf.setFillColor(6, 182, 212); // cyan-500
+      pdf.circle(12, 18, 7, "F");
+      pdf.setTextColor(255, 255, 255);
+      pdf.setFontSize(10);
+      pdf.setFont("helvetica", "bold");
+      pdf.text("J3", 12, 20, { align: "center" });
+
+      // Company name
+      pdf.setFontSize(14);
+      pdf.setTextColor(255, 255, 255);
+      pdf.text(contactInfo.name, 24, 20);
+
+      // Tagline
+      pdf.setFontSize(6);
+      pdf.setTextColor(34, 211, 238); // cyan-400
+      pdf.setFont("helvetica", "normal");
+      pdf.text(contactInfo.title, 24, 25);
+
+      // Contact info
+      pdf.setFontSize(7);
+      pdf.setTextColor(203, 213, 225); // slate-300
+
+      pdf.text(`Email: ${contactInfo.email}`, 5, 34);
+      pdf.text(`WhatsApp: ${contactInfo.phone}`, 5, 39);
+      pdf.text(`Local: ${contactInfo.location}`, 5, 44);
+      pdf.text(`Web: j3techflow.com`, 5, 49);
+
+      // QR Code - convert SVG to image
+      if (qrRef.current) {
+        const svgData = new XMLSerializer().serializeToString(qrRef.current);
+        const canvas = document.createElement("canvas");
+        const ctx = canvas.getContext("2d");
+        const img = new Image();
+        
+        await new Promise<void>((resolve) => {
+          img.onload = () => {
+            canvas.width = 150;
+            canvas.height = 150;
+            ctx?.drawImage(img, 0, 0);
+            const imgData = canvas.toDataURL("image/png");
+            pdf.addImage(imgData, "PNG", 65, 28, 20, 20);
+            resolve();
+          };
+          img.src = "data:image/svg+xml;base64," + btoa(unescape(encodeURIComponent(svgData)));
+        });
+      }
+
+      pdf.save("cartao-j3techflow.pdf");
+      toast.success("PDF gerado com sucesso!");
+    } catch (error) {
+      console.error("Erro ao gerar PDF:", error);
+      toast.error("Erro ao gerar PDF");
+    } finally {
+      setGeneratingPdf(false);
+    }
   };
 
   return (
@@ -154,6 +232,7 @@ END:VCARD`;
             {/* QR Code Section */}
             <div className="bg-white rounded-2xl p-4 mb-6 mx-auto w-fit">
               <QRCodeSVG
+                ref={qrRef}
                 value={contactInfo.website}
                 size={150}
                 level="H"
@@ -166,7 +245,7 @@ END:VCARD`;
             </p>
 
             {/* Action Buttons */}
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-2 gap-3 mb-3">
               <Button
                 onClick={handleDownloadVCard}
                 className="bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white rounded-xl h-12"
@@ -183,6 +262,17 @@ END:VCARD`;
                 {copied ? "Copiado!" : "Compartilhar"}
               </Button>
             </div>
+            
+            {/* PDF Download Button */}
+            <Button
+              onClick={handleDownloadPDF}
+              disabled={generatingPdf}
+              variant="outline"
+              className="w-full border-slate-600 text-slate-300 hover:bg-slate-700/50 rounded-xl h-12"
+            >
+              <FileDown className="w-4 h-4 mr-2" />
+              {generatingPdf ? "Gerando PDF..." : "Baixar PDF para Impressão"}
+            </Button>
 
             {/* Social Links */}
             <div className="flex justify-center gap-4 mt-6">
