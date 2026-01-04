@@ -86,6 +86,48 @@ END:VCARD`;
       pdf.setFillColor(8, 145, 178); // cyan-600
       pdf.rect(0, 0, 89, 15, "F");
 
+      const svgToPngDataUrl = async (svg: string, size = 64): Promise<string | null> => {
+        try {
+          const canvas = document.createElement("canvas");
+          canvas.width = size;
+          canvas.height = size;
+          const ctx = canvas.getContext("2d");
+          if (!ctx) return null;
+
+          const img = new Image();
+          await new Promise<void>((resolve) => {
+            img.onload = () => resolve();
+            img.onerror = () => resolve();
+            img.src =
+              "data:image/svg+xml;base64," +
+              btoa(unescape(encodeURIComponent(svg)));
+          });
+
+          ctx.clearRect(0, 0, size, size);
+          ctx.drawImage(img, 0, 0, size, size);
+          return canvas.toDataURL("image/png");
+        } catch {
+          return null;
+        }
+      };
+
+      const whatsappIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="12" fill="#22c55e"/>
+  <path d="M8.5 6.8c.3-.7.6-.7 1-.7h.8c.3 0 .7 0 .9.6.3.8 1 2.5 1.1 2.7.1.2.1.5 0 .7-.1.2-.2.4-.4.6l-.4.4c-.2.2-.3.4-.1.7.2.4.8 1.3 1.7 2.1.9.9 1.8 1.5 2.2 1.7.3.2.5.1.7-.1l.6-.6c.2-.2.5-.3.8-.2.3.1 2 .9 2.3 1 .3.1.5.2.6.3.1.1.1.8-.2 1.6-.3.8-1.5 1.5-2.1 1.5-.6 0-1.4.1-3.1-.6-2.1-.9-3.6-2.6-4.6-4.3-1-1.7-1.5-3.3-1.5-4.5 0-1.1.5-2 0.9-2.7z" fill="#ffffff"/>
+</svg>`;
+
+      const instagramIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="12" fill="#ec4899"/>
+  <rect x="7" y="7" width="10" height="10" rx="3" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="12" cy="12" r="3" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="15.5" cy="8.5" r="1" fill="#ffffff"/>
+</svg>`;
+
+      const [whatsappIconPng, instagramIconPng] = await Promise.all([
+        svgToPngDataUrl(whatsappIconSvg),
+        svgToPngDataUrl(instagramIconSvg),
+      ]);
+
       // Load and add logo image
       const logoImg = new Image();
       logoImg.crossOrigin = "anonymous";
@@ -138,9 +180,26 @@ END:VCARD`;
       pdf.setTextColor(203, 213, 225); // slate-300
 
       pdf.text(`Email: ${contactInfo.email}`, 5, 34);
-      pdf.text(`WhatsApp: ${contactInfo.phone}`, 5, 39);
+
+      const whatsappLine = `WhatsApp: ${contactInfo.phone}`;
+      if (whatsappIconPng) {
+        pdf.addImage(whatsappIconPng, "PNG", 5, 35.8, 3.5, 3.5);
+      }
+      pdf.text(whatsappLine, 10, 39);
+      pdf.link(10, 35.8, pdf.getTextWidth(whatsappLine), 4, {
+        url: `https://wa.me/${contactInfo.whatsapp}`,
+      });
+
       pdf.text(`Local: ${contactInfo.location}`, 5, 44);
-      pdf.text(`Instagram: @j3techflow`, 5, 49);
+
+      const instagramLine = `Instagram: @j3techflow`;
+      if (instagramIconPng) {
+        pdf.addImage(instagramIconPng, "PNG", 5, 45.8, 3.5, 3.5);
+      }
+      pdf.text(instagramLine, 10, 49);
+      pdf.link(10, 45.8, pdf.getTextWidth(instagramLine), 4, {
+        url: contactInfo.instagram,
+      });
 
       // QR Code - convert SVG to image
       if (qrRef.current) {
