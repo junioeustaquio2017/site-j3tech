@@ -32,7 +32,8 @@ const CartaoDigital = () => {
           url: currentUrl,
         });
       } catch (err) {
-        console.log("Erro ao compartilhar:", err);
+        // Fallback to copy link if share fails (permission denied, user cancelled, etc.)
+        handleCopyLink();
       }
     } else {
       handleCopyLink();
@@ -85,17 +86,45 @@ END:VCARD`;
       pdf.setFillColor(8, 145, 178); // cyan-600
       pdf.rect(0, 0, 89, 15, "F");
 
-      // Logo circle
-      pdf.setFillColor(6, 182, 212); // cyan-500
-      pdf.circle(12, 18, 7, "F");
-      pdf.setTextColor(255, 255, 255);
-      pdf.setFontSize(10);
-      pdf.setFont("helvetica", "bold");
-      pdf.text("J3", 12, 20, { align: "center" });
+      // Load and add logo image
+      const logoImg = new Image();
+      logoImg.crossOrigin = "anonymous";
+      
+      await new Promise<void>((resolve) => {
+        logoImg.onload = () => {
+          const logoCanvas = document.createElement("canvas");
+          const logoCtx = logoCanvas.getContext("2d");
+          logoCanvas.width = 100;
+          logoCanvas.height = 100;
+          
+          // White background for logo
+          if (logoCtx) {
+            logoCtx.fillStyle = "#ffffff";
+            logoCtx.fillRect(0, 0, 100, 100);
+            logoCtx.drawImage(logoImg, 5, 5, 90, 90);
+          }
+          
+          const logoData = logoCanvas.toDataURL("image/png");
+          pdf.addImage(logoData, "PNG", 5, 12, 14, 14);
+          resolve();
+        };
+        logoImg.onerror = () => {
+          // Fallback to text if logo fails
+          pdf.setFillColor(6, 182, 212);
+          pdf.circle(12, 18, 7, "F");
+          pdf.setTextColor(255, 255, 255);
+          pdf.setFontSize(10);
+          pdf.setFont("helvetica", "bold");
+          pdf.text("J3", 12, 20, { align: "center" });
+          resolve();
+        };
+        logoImg.src = logoTechflow;
+      });
 
       // Company name
       pdf.setFontSize(14);
       pdf.setTextColor(255, 255, 255);
+      pdf.setFont("helvetica", "bold");
       pdf.text(contactInfo.name, 24, 20);
 
       // Tagline
