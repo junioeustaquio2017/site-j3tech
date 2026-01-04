@@ -1,10 +1,10 @@
 import React, { useState, useRef } from "react";
-import { Mail, Phone, MapPin, Globe, Instagram, Download, Share2, Copy, Check, FileDown } from "lucide-react";
+import { Mail, Phone, MapPin, Instagram, Download, Share2, Check, FileDown } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
 import jsPDF from "jspdf";
-
+import logoTechflow from "@/assets/logo-techflow.png";
 const CartaoDigital = () => {
   const [copied, setCopied] = useState(false);
   const [generatingPdf, setGeneratingPdf] = useState(false);
@@ -111,7 +111,7 @@ END:VCARD`;
       pdf.text(`Email: ${contactInfo.email}`, 5, 34);
       pdf.text(`WhatsApp: ${contactInfo.phone}`, 5, 39);
       pdf.text(`Local: ${contactInfo.location}`, 5, 44);
-      pdf.text(`Web: j3techflow.com`, 5, 49);
+      pdf.text(`Instagram: @j3techflow`, 5, 49);
 
       // QR Code - convert SVG to image
       if (qrRef.current) {
@@ -159,8 +159,8 @@ END:VCARD`;
           <div className="relative h-32 bg-gradient-to-r from-cyan-600 via-blue-600 to-cyan-500">
             <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSAxMCAwIEwgMCAwIDAgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiBzdHJva2Utd2lkdGg9IjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')] opacity-30" />
             <div className="absolute -bottom-12 left-1/2 -translate-x-1/2">
-              <div className="w-24 h-24 bg-gradient-to-br from-cyan-400 to-blue-600 rounded-2xl flex items-center justify-center shadow-xl border-4 border-slate-800">
-                <span className="text-3xl font-bold text-white">J3</span>
+              <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center shadow-xl border-4 border-slate-800 overflow-hidden p-2">
+                <img src={logoTechflow} alt="J3 TechFlow Logo" className="w-full h-full object-contain" />
               </div>
             </div>
           </div>
@@ -204,17 +204,17 @@ END:VCARD`;
               </a>
 
               <a
-                href={contactInfo.website}
+                href={contactInfo.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-4 p-3 rounded-xl bg-slate-800/50 hover:bg-slate-700/50 transition-colors group"
               >
-                <div className="w-10 h-10 bg-cyan-500/20 rounded-lg flex items-center justify-center group-hover:bg-cyan-500/30 transition-colors">
-                  <Globe className="w-5 h-5 text-cyan-400" />
+                <div className="w-10 h-10 bg-pink-500/20 rounded-lg flex items-center justify-center group-hover:bg-pink-500/30 transition-colors">
+                  <Instagram className="w-5 h-5 text-pink-400" />
                 </div>
                 <div>
-                  <p className="text-xs text-slate-400">Website</p>
-                  <p className="text-white">j3techflow.com</p>
+                  <p className="text-xs text-slate-400">Instagram</p>
+                  <p className="text-white">@j3techflow</p>
                 </div>
               </a>
 
@@ -274,17 +274,6 @@ END:VCARD`;
               {generatingPdf ? "Gerando PDF..." : "Baixar PDF para Impressão"}
             </Button>
 
-            {/* Social Links */}
-            <div className="flex justify-center gap-4 mt-6">
-              <a
-                href={contactInfo.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-10 h-10 bg-slate-700/50 hover:bg-pink-600/30 rounded-lg flex items-center justify-center transition-colors"
-              >
-                <Instagram className="w-5 h-5 text-slate-300" />
-              </a>
-            </div>
           </div>
         </div>
 
