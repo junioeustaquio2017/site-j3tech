@@ -97,9 +97,9 @@ END:VCARD`;
           logoCanvas.width = 100;
           logoCanvas.height = 100;
           
-          // White background for logo
+          // Dark background matching card theme
           if (logoCtx) {
-            logoCtx.fillStyle = "#ffffff";
+            logoCtx.fillStyle = "#1e293b"; // slate-800
             logoCtx.fillRect(0, 0, 100, 100);
             logoCtx.drawImage(logoImg, 5, 5, 90, 90);
           }
@@ -188,7 +188,7 @@ END:VCARD`;
           <div className="relative h-32 bg-gradient-to-r from-cyan-600 via-blue-600 to-cyan-500">
             <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSAxMCAwIEwgMCAwIDAgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIiBzdHJva2Utd2lkdGg9IjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')] opacity-30" />
             <div className="absolute -bottom-12 left-1/2 -translate-x-1/2">
-              <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center shadow-xl border-4 border-slate-800 overflow-hidden p-2">
+              <div className="w-24 h-24 bg-gradient-to-br from-slate-800 to-slate-900 rounded-2xl flex items-center justify-center shadow-xl border-4 border-cyan-500/30 overflow-hidden p-2">
                 <img src={logoTechflow} alt="J3 TechFlow Logo" className="w-full h-full object-contain" />
               </div>
             </div>
