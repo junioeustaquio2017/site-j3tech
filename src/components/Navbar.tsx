@@ -39,11 +39,10 @@ const Navbar = () => {
   const navItems = [{
     name: "Início",
     path: "/"
-  },
-  {
+  }, {
     name: "Agentes IA",
     path: "/agentes"
-  }, 
+  },
   // TEMPORARIAMENTE OCULTO - Descomentar para reativar
   // {
   //   name: "Sobre Nós",
@@ -81,8 +80,8 @@ const Navbar = () => {
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center">
               <Link to="/" className="flex items-center space-x-2">
-                <span className="text-2xl font-bold text-exertion-400">J3Tech</span>
-                <span className="text-xl font-medium text-zinc-200">Solutions</span>
+                <span className="text-2xl font-bold text-exertion-400">J3TechFlow</span>
+                
               </Link>
             </div>
 
