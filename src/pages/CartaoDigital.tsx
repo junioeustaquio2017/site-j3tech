@@ -4,7 +4,7 @@ import { QRCodeSVG } from "qrcode.react";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
 import jsPDF from "jspdf";
-import logoTechflow from "@/assets/logo-techflow.png";
+import logoTechflow from "@/assets/logo-cartao.png";
 const CartaoDigital = () => {
   const [copied, setCopied] = useState(false);
   const [generatingPdf, setGeneratingPdf] = useState(false);
