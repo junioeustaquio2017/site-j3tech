@@ -163,13 +163,17 @@ const ProcessSection = () => {
 
         <div className="mt-16 text-center">
           <p className="text-zinc-400 mb-6">Pronto para começar seu projeto?</p>
-          <a 
-            href="/contacto"
-            className="inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-blue-500/50 transition-all"
+          <button 
+            onClick={() => {
+              if ((window as any).$chatwoot) {
+                (window as any).$chatwoot.toggle('open');
+              }
+            }}
+            className="inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-blue-500/50 transition-all cursor-pointer"
           >
             Iniciar Projeto
             <Rocket size={20} className="ml-2" />
-          </a>
+          </button>
         </div>
       </div>
     </section>
