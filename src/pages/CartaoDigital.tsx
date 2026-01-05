@@ -179,28 +179,29 @@ END:VCARD`;
       pdf.setFontSize(7);
       pdf.setTextColor(203, 213, 225); // slate-300
 
-      pdf.text(`Email: ${contactInfo.email}`, 5, 34);
-
+      // WhatsApp
       const whatsappText = contactInfo.phone;
       if (whatsappIconPng) {
-        pdf.addImage(whatsappIconPng, "PNG", 5, 35.8, 3.5, 3.5);
+        pdf.addImage(whatsappIconPng, "PNG", 5, 30.8, 3.5, 3.5);
       }
-      pdf.text(whatsappText, 10, 39);
+      pdf.text(whatsappText, 10, 34);
       const whatsappMessage = encodeURIComponent("Gostaria de mais informações sobre a J3TechFlow.");
-      pdf.link(5, 35.8, pdf.getTextWidth(whatsappText) + 5, 4, {
+      pdf.link(5, 30.8, pdf.getTextWidth(whatsappText) + 5, 4, {
         url: `https://wa.me/${contactInfo.whatsapp}?text=${whatsappMessage}`,
       });
 
-      pdf.text(contactInfo.location, 5, 44);
-
+      // Instagram
       const instagramText = `@j3techflow`;
       if (instagramIconPng) {
-        pdf.addImage(instagramIconPng, "PNG", 5, 45.8, 3.5, 3.5);
+        pdf.addImage(instagramIconPng, "PNG", 5, 36.8, 3.5, 3.5);
       }
-      pdf.text(instagramText, 10, 49);
-      pdf.link(5, 45.8, pdf.getTextWidth(instagramText) + 5, 4, {
+      pdf.text(instagramText, 10, 40);
+      pdf.link(5, 36.8, pdf.getTextWidth(instagramText) + 5, 4, {
         url: contactInfo.instagram,
       });
+
+      // Endereço
+      pdf.text(contactInfo.location, 5, 47);
 
       // QR Code - convert SVG to image
       if (qrRef.current) {
