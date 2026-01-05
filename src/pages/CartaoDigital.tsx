@@ -181,23 +181,24 @@ END:VCARD`;
 
       pdf.text(`Email: ${contactInfo.email}`, 5, 34);
 
-      const whatsappLine = `WhatsApp: ${contactInfo.phone}`;
+      const whatsappText = contactInfo.phone;
       if (whatsappIconPng) {
         pdf.addImage(whatsappIconPng, "PNG", 5, 35.8, 3.5, 3.5);
       }
-      pdf.text(whatsappLine, 10, 39);
-      pdf.link(10, 35.8, pdf.getTextWidth(whatsappLine), 4, {
-        url: `https://wa.me/${contactInfo.whatsapp}`,
+      pdf.text(whatsappText, 10, 39);
+      const whatsappMessage = encodeURIComponent("Gostaria de mais informações sobre a J3TechFlow.");
+      pdf.link(5, 35.8, pdf.getTextWidth(whatsappText) + 5, 4, {
+        url: `https://wa.me/${contactInfo.whatsapp}?text=${whatsappMessage}`,
       });
 
-      pdf.text(`Local: ${contactInfo.location}`, 5, 44);
+      pdf.text(contactInfo.location, 5, 44);
 
-      const instagramLine = `Instagram: @j3techflow`;
+      const instagramText = `@j3techflow`;
       if (instagramIconPng) {
         pdf.addImage(instagramIconPng, "PNG", 5, 45.8, 3.5, 3.5);
       }
-      pdf.text(instagramLine, 10, 49);
-      pdf.link(10, 45.8, pdf.getTextWidth(instagramLine), 4, {
+      pdf.text(instagramText, 10, 49);
+      pdf.link(5, 45.8, pdf.getTextWidth(instagramText) + 5, 4, {
         url: contactInfo.instagram,
       });
 
